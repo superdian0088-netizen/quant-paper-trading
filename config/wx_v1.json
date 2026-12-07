@@ -1,0 +1,75 @@
+{
+ "version": "wx_v1",
+ "description": "Leaderboard A: Polymarket daily highest-temperature buckets, METAR-settled cities. PAPER ONLY.",
+ "forward_start_utc": "2026-12-07T16:00:00Z",
+ "forward_end_utc": "2027-01-07T16:00:00Z",
+ "scan_interval_min": 10,
+ "forecast_refresh_min": 60,
+ "ensemble_refresh_min": 360,
+ "ensemble_models": "gfs025,ecmwf_ifs025",
+ "calibration_params": "calib/params_live.json",
+ "fee_rate": 0.01,
+ "bankroll": 100.0,
+ "primary_single_city": "london",
+ "strategies": {
+  "NOBET": {
+   "type": "none"
+  },
+  "CAL_8PP": {
+   "type": "edge",
+   "model": "CAL",
+   "leads": [
+    0,
+    1
+   ],
+   "edge_min": 0.08,
+   "kelly_mult": 0.25,
+   "max_frac": 0.06,
+   "max_open_frac": 0.6,
+   "min_price": 0.02,
+   "max_price": 0.95,
+   "latest_local_hour": 22
+  },
+  "CAL_8PP_L0": {
+   "type": "edge",
+   "model": "CAL",
+   "leads": [
+    0
+   ],
+   "edge_min": 0.08,
+   "kelly_mult": 0.25,
+   "max_frac": 0.06,
+   "max_open_frac": 0.6,
+   "min_price": 0.02,
+   "max_price": 0.95,
+   "latest_local_hour": 22
+  },
+  "RAW_8PP": {
+   "type": "edge",
+   "model": "RAW",
+   "leads": [
+    0,
+    1
+   ],
+   "edge_min": 0.08,
+   "kelly_mult": 0.25,
+   "max_frac": 0.06,
+   "max_open_frac": 0.6,
+   "min_price": 0.02,
+   "max_price": 0.95,
+   "latest_local_hour": 22
+  },
+  "FAV_D1_CONTROL": {
+   "type": "favorite",
+   "leads": [
+    1
+   ],
+   "decision_local_hour": 18,
+   "min_price": 0.35,
+   "max_price": 0.7,
+   "stake_frac": 0.03,
+   "max_open_frac": 0.6
+  }
+ },
+ "notes": "Edge = model_p(side) - (ask + 0.01*p*(1-p)); re-checked at VWAP. Quarter-Kelly capped 6% equity, max 1 position per event per strategy, open exposure cap 60%. Hold to official settlement. FAV_D1_CONTROL is a market-favorite control: hypothesis noticed on Nov16-Dec05 replay did NOT replicate on Sep15-Nov15 (-1.5%/$ +-3.9%)."
+}

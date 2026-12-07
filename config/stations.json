@@ -1,0 +1,482 @@
+[
+ {
+  "city": "amsterdam",
+  "icao": "EHAM",
+  "unit": "C",
+  "lat": 52.315,
+  "lon": 4.79,
+  "elev": -2,
+  "site": "Amsterdam/Schiphol Arpt",
+  "tz": "Europe/Amsterdam"
+ },
+ {
+  "city": "ankara",
+  "icao": "LTAC",
+  "unit": "C",
+  "lat": 40.128,
+  "lon": 32.995,
+  "elev": 952,
+  "site": "Ankara/Esenboğa Intl",
+  "tz": "Europe/Istanbul"
+ },
+ {
+  "city": "atlanta",
+  "icao": "KATL",
+  "unit": "F",
+  "lat": 33.62972,
+  "lon": -84.44223,
+  "elev": 309,
+  "site": "Atlanta/Hartsfield-Jackson Intl",
+  "tz": "America/New_York"
+ },
+ {
+  "city": "austin",
+  "icao": "KAUS",
+  "unit": "F",
+  "lat": 30.1831,
+  "lon": -97.68063,
+  "elev": 148,
+  "site": "Austin/Bergstrom Intl",
+  "tz": "America/Chicago"
+ },
+ {
+  "city": "beijing",
+  "icao": "ZBAA",
+  "unit": "C",
+  "lat": 40.082,
+  "lon": 116.603,
+  "elev": 31,
+  "site": "Beijing Intl",
+  "tz": "Asia/Shanghai"
+ },
+ {
+  "city": "buenos-aires",
+  "icao": "SAEZ",
+  "unit": "C",
+  "lat": -34.822,
+  "lon": -58.536,
+  "elev": 16,
+  "site": "Buenos Aires/Pistarini Arpt",
+  "tz": "America/Argentina/Buenos_Aires"
+ },
+ {
+  "city": "busan",
+  "icao": "RKPK",
+  "unit": "C",
+  "lat": 35.179,
+  "lon": 128.938,
+  "elev": 3,
+  "site": "Busan/Gimhae Intl",
+  "tz": "Asia/Seoul"
+ },
+ {
+  "city": "cape-town",
+  "icao": "FACT",
+  "unit": "C",
+  "lat": -33.965,
+  "lon": 18.602,
+  "elev": 48,
+  "site": "Capetown Intl",
+  "tz": "Africa/Johannesburg"
+ },
+ {
+  "city": "chengdu",
+  "icao": "ZUUU",
+  "unit": "C",
+  "lat": 30.576,
+  "lon": 103.95,
+  "elev": 494,
+  "site": "Chengdu/Shuangliu Intl",
+  "tz": "Asia/Shanghai"
+ },
+ {
+  "city": "chicago",
+  "icao": "KORD",
+  "unit": "F",
+  "lat": 41.96017,
+  "lon": -87.93161,
+  "elev": 202,
+  "site": "Chicago/O'Hare Intl",
+  "tz": "America/Chicago"
+ },
+ {
+  "city": "chongqing",
+  "icao": "ZUCK",
+  "unit": "C",
+  "lat": 29.718,
+  "lon": 106.639,
+  "elev": 416,
+  "site": "Chongqing/Jiangbei Intl",
+  "tz": "Asia/Shanghai"
+ },
+ {
+  "city": "dallas",
+  "icao": "KDAL",
+  "unit": "F",
+  "lat": 32.83836,
+  "lon": -96.83584,
+  "elev": 148,
+  "site": "Dallas/Love Fld",
+  "tz": "America/Chicago"
+ },
+ {
+  "city": "denver",
+  "icao": "KDEN",
+  "unit": "F",
+  "lat": 39.84657,
+  "lon": -104.65623,
+  "elev": 1656,
+  "site": "Denver Intl",
+  "tz": "America/Denver"
+ },
+ {
+  "city": "guangzhou",
+  "icao": "ZGGG",
+  "unit": "C",
+  "lat": 23.392,
+  "lon": 113.307,
+  "elev": 11,
+  "site": "Guangzhou/Baiyun Intl",
+  "tz": "Asia/Shanghai"
+ },
+ {
+  "city": "helsinki",
+  "icao": "EFHK",
+  "unit": "C",
+  "lat": 60.327,
+  "lon": 24.957,
+  "elev": 56,
+  "site": "Helsinki/Vantaa Arpt",
+  "tz": "Europe/Helsinki"
+ },
+ {
+  "city": "houston",
+  "icao": "KHOU",
+  "unit": "F",
+  "lat": 29.64582,
+  "lon": -95.28214,
+  "elev": 13,
+  "site": "Houston/Hobby Arpt",
+  "tz": "America/Chicago"
+ },
+ {
+  "city": "istanbul",
+  "icao": "LTFM",
+  "unit": "C",
+  "lat": 41.262,
+  "lon": 28.74,
+  "elev": 99,
+  "site": "Istanbul Arpt",
+  "tz": "Europe/Istanbul"
+ },
+ {
+  "city": "jeddah",
+  "icao": "OEJN",
+  "unit": "C",
+  "lat": 21.685,
+  "lon": 39.166,
+  "elev": 8,
+  "site": "Jeddah/King Abdulaziz Intl",
+  "tz": "Asia/Riyadh"
+ },
+ {
+  "city": "karachi",
+  "icao": "OPKC",
+  "unit": "C",
+  "lat": 24.902,
+  "lon": 67.139,
+  "elev": 20,
+  "site": "Karachi/Jinnah Intl",
+  "tz": "Asia/Karachi"
+ },
+ {
+  "city": "kuala-lumpur",
+  "icao": "WMKK",
+  "unit": "C",
+  "lat": 2.747,
+  "lon": 101.714,
+  "elev": 21,
+  "site": "Kuala Lumpur Intl",
+  "tz": "Asia/Kuala_Lumpur"
+ },
+ {
+  "city": "london",
+  "icao": "EGLC",
+  "unit": "C",
+  "lat": 51.505,
+  "lon": 0.055,
+  "elev": 10,
+  "site": "London City Arpt",
+  "tz": "Europe/London"
+ },
+ {
+  "city": "los-angeles",
+  "icao": "KLAX",
+  "unit": "F",
+  "lat": 33.93817,
+  "lon": -118.3866,
+  "elev": 30,
+  "site": "Los Angeles Intl",
+  "tz": "America/Los_Angeles"
+ },
+ {
+  "city": "lucknow",
+  "icao": "VILK",
+  "unit": "C",
+  "lat": 26.761,
+  "lon": 80.889,
+  "elev": 121,
+  "site": "Lucknow/Singh Arpt",
+  "tz": "Asia/Kolkata"
+ },
+ {
+  "city": "madrid",
+  "icao": "LEMD",
+  "unit": "C",
+  "lat": 40.466,
+  "lon": -3.555,
+  "elev": 589,
+  "site": "Madrid/Barajas Arpt",
+  "tz": "Europe/Madrid"
+ },
+ {
+  "city": "manila",
+  "icao": "RPLL",
+  "unit": "C",
+  "lat": 14.507,
+  "lon": 121.004,
+  "elev": 15,
+  "site": "Manila/Aquino Intl",
+  "tz": "Asia/Manila"
+ },
+ {
+  "city": "mexico-city",
+  "icao": "MMMX",
+  "unit": "C",
+  "lat": 19.436,
+  "lon": -99.072,
+  "elev": 2224,
+  "site": "Mexico City Intl",
+  "tz": "America/Mexico_City"
+ },
+ {
+  "city": "miami",
+  "icao": "KMIA",
+  "unit": "F",
+  "lat": 25.78806,
+  "lon": -80.31692,
+  "elev": 1,
+  "site": "Miami Intl",
+  "tz": "America/New_York"
+ },
+ {
+  "city": "milan",
+  "icao": "LIMC",
+  "unit": "C",
+  "lat": 45.631,
+  "lon": 8.728,
+  "elev": 221,
+  "site": "Milan/Malpensa Arpt",
+  "tz": "Europe/Rome"
+ },
+ {
+  "city": "moscow",
+  "icao": "UUWW",
+  "unit": "C",
+  "lat": 55.592,
+  "lon": 37.261,
+  "elev": 195,
+  "site": "Moscow/Vnukovo Arpt",
+  "tz": "Europe/Moscow"
+ },
+ {
+  "city": "munich",
+  "icao": "EDDM",
+  "unit": "C",
+  "lat": 48.348,
+  "lon": 11.813,
+  "elev": 445,
+  "site": "Munich Intl",
+  "tz": "Europe/Berlin"
+ },
+ {
+  "city": "nyc",
+  "icao": "KLGA",
+  "unit": "F",
+  "lat": 40.77945,
+  "lon": -73.88027,
+  "elev": 9,
+  "site": "New York/La Guardia Arpt",
+  "tz": "America/New_York"
+ },
+ {
+  "city": "panama-city",
+  "icao": "MPMG",
+  "unit": "C",
+  "lat": 8.967,
+  "lon": -79.555,
+  "elev": 6,
+  "site": "Panama/Gelabert Intl",
+  "tz": "America/Panama"
+ },
+ {
+  "city": "paris",
+  "icao": "LFPB",
+  "unit": "C",
+  "lat": 48.967,
+  "lon": 2.428,
+  "elev": 50,
+  "site": "Paris/Le Bourge Arpt",
+  "tz": "Europe/Paris"
+ },
+ {
+  "city": "qingdao",
+  "icao": "ZSQD",
+  "unit": "C",
+  "lat": 36.362,
+  "lon": 120.087,
+  "elev": 2,
+  "site": "Qingdao/Jiaodong Arpt",
+  "tz": "Asia/Shanghai"
+ },
+ {
+  "city": "san-francisco",
+  "icao": "KSFO",
+  "unit": "F",
+  "lat": 37.61961,
+  "lon": -122.36561,
+  "elev": 2,
+  "site": "San Francisco Intl",
+  "tz": "America/Los_Angeles"
+ },
+ {
+  "city": "sao-paulo",
+  "icao": "SBGR",
+  "unit": "C",
+  "lat": -23.432,
+  "lon": -46.469,
+  "elev": 745,
+  "site": "Sao Paulo Intl",
+  "tz": "America/Sao_Paulo"
+ },
+ {
+  "city": "seattle",
+  "icao": "KSEA",
+  "unit": "F",
+  "lat": 47.44467,
+  "lon": -122.31442,
+  "elev": 115,
+  "site": "Seattle-Tacoma Intl",
+  "tz": "America/Los_Angeles"
+ },
+ {
+  "city": "seoul",
+  "icao": "RKSI",
+  "unit": "C",
+  "lat": 37.469,
+  "lon": 126.451,
+  "elev": 7,
+  "site": "Seoul/Incheon Intl",
+  "tz": "Asia/Seoul"
+ },
+ {
+  "city": "shanghai",
+  "icao": "ZSPD",
+  "unit": "C",
+  "lat": 31.146,
+  "lon": 121.8,
+  "elev": 4,
+  "site": "Shanghai/Pudong Intl",
+  "tz": "Asia/Shanghai"
+ },
+ {
+  "city": "shenzhen",
+  "icao": "ZGSZ",
+  "unit": "C",
+  "lat": 22.639,
+  "lon": 113.803,
+  "elev": 18,
+  "site": "Shenzhen/Boan Intl",
+  "tz": "Asia/Shanghai"
+ },
+ {
+  "city": "singapore",
+  "icao": "WSSS",
+  "unit": "C",
+  "lat": 1.368,
+  "lon": 103.982,
+  "elev": 17,
+  "site": "Singapore/Changi Intl",
+  "tz": "Asia/Singapore"
+ },
+ {
+  "city": "taipei",
+  "icao": "RCSS",
+  "unit": "C",
+  "lat": 25.069,
+  "lon": 121.552,
+  "elev": 8,
+  "site": "Taipei/Songshan Arpt",
+  "tz": "Asia/Taipei"
+ },
+ {
+  "city": "tel-aviv",
+  "icao": "LLBG",
+  "unit": "C",
+  "lat": 32.011,
+  "lon": 34.887,
+  "elev": 35,
+  "site": "Tel Aviv/Ben Gurion Arpt",
+  "tz": "Asia/Jerusalem"
+ },
+ {
+  "city": "tokyo",
+  "icao": "RJTT",
+  "unit": "C",
+  "lat": 35.553,
+  "lon": 139.781,
+  "elev": 5,
+  "site": "Tokyo/Haneda Intl",
+  "tz": "Asia/Tokyo"
+ },
+ {
+  "city": "toronto",
+  "icao": "CYYZ",
+  "unit": "C",
+  "lat": 43.679,
+  "lon": -79.629,
+  "elev": 171,
+  "site": "Toronto/Pearson Intl",
+  "tz": "America/Toronto"
+ },
+ {
+  "city": "warsaw",
+  "icao": "EPWA",
+  "unit": "C",
+  "lat": 52.163,
+  "lon": 20.961,
+  "elev": 107,
+  "site": "Warsaw/Chopin Arpt",
+  "tz": "Europe/Warsaw"
+ },
+ {
+  "city": "wellington",
+  "icao": "NZWN",
+  "unit": "C",
+  "lat": -41.331,
+  "lon": 174.806,
+  "elev": 12,
+  "site": "Wellington Intl",
+  "tz": "Pacific/Auckland"
+ },
+ {
+  "city": "wuhan",
+  "icao": "ZHHH",
+  "unit": "C",
+  "lat": 30.783,
+  "lon": 114.205,
+  "elev": 33,
+  "site": "Wuhan/Tianhe Intl",
+  "tz": "Asia/Shanghai"
+ }
+]

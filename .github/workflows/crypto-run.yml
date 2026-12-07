@@ -1,0 +1,44 @@
+name: crypto-run
+# Leaderboards B (crypto_v1) and C (crypto_aggr_v1) PAPER engines, one hourly pass each (box used hh:01:30 / hh:02:30 UTC).
+# Frozen engines unchanged: python src/crypto_paper.py --once ; python src/crypto_aggr.py --once
+on:
+  schedule:
+    - cron: "3 * * * *"
+  workflow_dispatch:
+concurrency:
+  group: crypto-run
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          ref: data
+          path: state
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Restore ledgers
+        run: scripts/ci_restore.sh
+      - name: crypto_v1 (frozen)
+        run: python src/crypto_paper.py --once
+      - name: crypto_aggr_v1 (frozen)
+        run: python src/crypto_aggr.py --once
+      - name: Show logs
+        if: always()
+        run: tail -n 10 logs/crypto.log logs/aggr.log || true
+      - name: Persist state to data branch
+        run: |
+          scripts/ci_persist.sh crypto crypto_
+          scripts/ci_persist.sh aggr aggr_
+      - name: Fail the run if an engine logged an error or freeze failure
+        if: always()
+        run: |
+          if grep -E " (scan )?error |FREEZE CHECK FAILED" logs/crypto.log logs/aggr.log | tail -n 5 | grep .; then exit 1; fi

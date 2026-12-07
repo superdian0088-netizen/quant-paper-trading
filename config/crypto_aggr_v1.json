@@ -1,0 +1,28 @@
+{
+ "version": "crypto_aggr_v1",
+ "description": "AGGRESSIVE SLEEVE (separate leaderboard): leveraged / small-cap trend ideas on Binance USDT-M perps. PAPER ONLY. Blow-ups are terminal and reported.",
+ "forward_start_utc": "2026-12-07T16:00:00Z",
+ "forward_end_utc": "2027-01-07T16:00:00Z",
+ "bankroll": 1000.0,
+ "taker_fee": 0.0005,
+ "extra_slippage": 0.0002,
+ "smallcap_extra_slippage": 0.0015,
+ "stop_fill_slippage": 0.005,
+ "maint_margin_major": 0.01,
+ "maint_margin_other": 0.025,
+ "liquidation_fee": 0.0125,
+ "majors": ["BTCUSDT", "ETHUSDT"],
+ "exclude_bases": ["USDC","FDUSD","TUSD","BUSD","USDP","DAI","USDE","USD1","EUR","XUSD","RLUSD","PYUSD","BFUSD","PAXG","XAUT"],
+ "min_listing_days": 60,
+ "risk": {"max_gross_leverage": 5.05, "assumed_leverage": 10.0, "daily_loss_limit": 1.0, "per_position_loss_limit": 1.0,
+          "note": "kill switches disabled by design here (1.0); liquidation model is the only backstop"},
+ "strategies": {
+  "AGG_XSMOM_3X": {"schedule": "weekly_mon_01", "universe_n": 30, "signal": "ret21", "n_long": 3, "n_short": 3, "gross": 3.0,
+                   "rule": "weekly Mon 01:00 UTC: top-30 by 30d quote volume, long 3 best / short 3 worst 21d return, gross 3x"},
+  "AGG_BTCETH_TREND_5X": {"schedule": "daily_00", "signal": "sma50_trend", "symbols": ["BTCUSDT","ETHUSDT"], "gross": 5.0,
+                   "rule": "daily 00:00 UTC: each of BTC/ETH 2.5x long if last close > SMA50 of daily closes else 2.5x short"},
+  "AGG_TOPMOVERS_SC": {"schedule": "daily_00", "signal": "topmovers_7d", "rank_skip": 30, "min_qvol_30d": 5.0e7, "n_long": 3, "gross": 3.0,
+                   "stop_loss": 0.15,
+                   "rule": "daily 00:00 UTC: small caps = outside top-30 by 30d qvol but 30d qvol >= $50M; long top-3 by 7d return, 1x each (3x gross); per-leg stop -15% from entry checked on 1h lows, filled at stop -0.5%; rebalanced daily"}
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "version": "wx_v1",
+ "frozen_at_utc": "2026-12-07T08:17:31Z",
+ "forward_start_utc": "2026-12-07T16:00:00Z",
+ "forward_end_utc": "2027-01-07T16:00:00Z",
+ "config_sha256": "0012dd70a407ebfec7fcc106f0d86af12046ce5f1410f4ee91ba6808844a0662",
+ "files": {
+  "config/wx_v1.json": "0012dd70a407ebfec7fcc106f0d86af12046ce5f1410f4ee91ba6808844a0662",
+  "config/stations.json": "f8cb7a6c5f193780865253f4807c1362ac1f41edd4a8fb61dd52d1457d4a5611",
+  "calib/params_live.json": "1eefbba451df2ed7360ed9e496f66091d4d7f2d4faf404bdb3c4de6ff14a2f2c",
+  "src/common.py": "2c1443d6c36ec7324364ed6e0a6de922e9493052bcbce07c663ce8d3ec44e24c",
+  "src/wx_model.py": "bc05d822d3ea4e6d3208eeb8b854824e6902d3c2a8deb2461051009aeccd2464",
+  "src/wx_collector.py": "1aba486b505a8a45d60aee6490b22854ac83ed0d426084008bf657acede5443d"
+ }
+}

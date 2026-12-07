@@ -1,0 +1,76 @@
+{
+ "version": "crypto_v1",
+ "description": "Leaderboard B: Binance USDT-M perpetual cross-sectional strategies, PAPER ONLY, public data.",
+ "forward_start_utc": "2026-12-07T16:00:00Z",
+ "forward_end_utc": "2027-01-07T16:00:00Z",
+ "bankroll": 1000.0,
+ "feasibility_bankroll": 100.0,
+ "taker_fee": 0.0005,
+ "extra_slippage": 0.0002,
+ "stress_cost_multiplier": 2.0,
+ "exclude_bases": [
+  "USDC",
+  "FDUSD",
+  "TUSD",
+  "BUSD",
+  "USDP",
+  "DAI",
+  "USDE",
+  "USD1",
+  "EUR",
+  "XUSD",
+  "RLUSD",
+  "PYUSD",
+  "BFUSD",
+  "PAXG",
+  "XAUT"
+ ],
+ "min_listing_days": 120,
+ "inception_rebalance": true,
+ "strategies": {
+  "MOM90_M": {
+   "schedule": "monthly",
+   "universe_n": 20,
+   "signal": "ret90",
+   "n_long": 4,
+   "n_short": 4,
+   "gross": 1.0
+  },
+  "RSJ_M": {
+   "schedule": "monthly",
+   "universe_n": 20,
+   "signal": "rsj720h",
+   "n_long": 3,
+   "n_short": 3,
+   "gross": 1.0
+  },
+  "MOMFIP_W": {
+   "schedule": "weekly_mon_01",
+   "universe_n": 30,
+   "signal": "mom21_fip",
+   "n_long": 2,
+   "n_short": 2,
+   "gross": 1.0
+  },
+  "BTC_HOLD": {
+   "schedule": "inception_only",
+   "signal": "btc",
+   "gross": 1.0
+  },
+  "CASH": {
+   "schedule": "none"
+  }
+ },
+ "execution": {
+  "mode": "paper",
+  "exchange": "binance",
+  "note": "demo/live require config change + env keys + logs/ARMED_<mode>; not enabled in this run"
+ },
+ "risk": {
+  "max_gross_leverage": 1.05,
+  "assumed_leverage": 2.0,
+  "daily_loss_limit": 0.08,
+  "per_position_loss_limit": 0.04,
+  "note": "catastrophe kill switches, not strategy stops: daily equity loss >=8% -> flatten + sticky HALT file; single leg loss >=4% equity -> close that leg"
+ }
+}

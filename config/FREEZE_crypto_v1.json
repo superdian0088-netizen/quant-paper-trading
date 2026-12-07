@@ -1,0 +1,13 @@
+{
+ "version": "crypto_v1",
+ "frozen_at_utc": "2026-12-07T08:17:31Z",
+ "forward_start_utc": "2026-12-07T16:00:00Z",
+ "forward_end_utc": "2027-01-07T16:00:00Z",
+ "config_sha256": "93798030585435f8cd8a7482c2aa70abe1b0b04464403ff981f01fb07ba6ea21",
+ "files": {
+  "config/crypto_v1.json": "93798030585435f8cd8a7482c2aa70abe1b0b04464403ff981f01fb07ba6ea21",
+  "src/common.py": "2c1443d6c36ec7324364ed6e0a6de922e9493052bcbce07c663ce8d3ec44e24c",
+  "src/execution.py": "d4ce92c48bdc7c78817b7e9fbf18314f31351be52c9857971df7acce9ef933fe",
+  "src/crypto_paper.py": "7d750f2936b2b004cf19d903b65511628c2039c2743ea97d675fe448910b4253"
+ }
+}
