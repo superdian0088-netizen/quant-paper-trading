@@ -1,0 +1,48 @@
+name: wx-scan
+# Leaderboard A (Polymarket daily max temperature) PAPER scan, one scan per run, every 10 minutes.
+# Runs the frozen engine unchanged: python src/wx_collector.py --once. State lives on the `data` branch.
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+concurrency:
+  group: wx-scan
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 9
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/checkout@v7
+        with:
+          ref: data
+          path: state
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Restore ledgers
+        run: scripts/ci_restore.sh
+      - name: Scan once (frozen wx_v1 engine)
+        run: python src/wx_collector.py --once
+      - name: Show log
+        if: always()
+        run: tail -n 20 logs/wx.log || true
+      - name: Persist state to data branch
+        run: scripts/ci_persist.sh wx wx_
+      - name: Upload raw snapshots to release
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: scripts/ci_upload_snapshots.sh
+      - name: Fail the run if an engine logged an error or freeze failure
+        if: always()
+        run: |
+          if grep -E " (scan )?error |FREEZE CHECK FAILED" logs/wx.log | tail -n 5 | grep .; then exit 1; fi

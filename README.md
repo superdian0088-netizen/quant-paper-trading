@@ -1,0 +1,1 @@
+This `data` branch stores paper-trading ledgers written by GitHub Actions, plus a copy of `.github/workflows` (needed because this branch is currently the repository default; scheduled workflows must live on the default branch). The jobs always check out `main` for code. Do not edit engines here.

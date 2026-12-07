@@ -1,0 +1,19 @@
+name: verify-freeze
+# Daily check that every frozen file still matches its FREEZE_*.json SHA256 (fails loudly if not).
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Verify freeze hashes
+        run: python3 scripts/verify_freeze.py
