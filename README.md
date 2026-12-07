@@ -24,3 +24,10 @@ git worktree add state origin/data   # or: git checkout data
 cp -r state/ledgers ledgers && pip install -r requirements.txt && python report.py
 ```
 Full methodology: [docs/LAB_README.md](docs/LAB_README.md).
+
+## Branches
+* `main` — code, frozen config, workflows.
+* `data` — ledgers / status written after every Actions run (and, currently, a copy of the workflow files).
+
+> This repo's **default branch is `data`** because that branch was pushed first to an empty repo, and a fine-grained PAT cannot change the default (needs the Administration permission). GitHub only registers `schedule` and `workflow_dispatch` from the default branch, so the workflow YAML is also kept on `data`. The jobs themselves always `checkout` `main` for code. If you can, switch Settings → General → Default branch to `main`; after that the YAML on `data` is only a fallback.
+
