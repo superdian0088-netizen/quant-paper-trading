@@ -45,6 +45,9 @@ else
     if [[ -f "$LAB/$f" ]]; then kill "$(cat "$LAB/$f")" 2>/dev/null || true; rm -f "$LAB/$f"; echo "stopped $e"; fi
     pkill -f "$pat" 2>/dev/null || true
   done
+  # Restart watchdog so it re-reads MODE_ACTIONS (a already-running loop would still start the old engines).
+  if [[ -f "$LAB/run/watchdog.pid" ]]; then kill "$(cat "$LAB/run/watchdog.pid")" 2>/dev/null || true; rm -f "$LAB/run/watchdog.pid"; fi
+  (cd "$LAB" && ./start.sh)
 fi
 # 4) re-seed data branch ledgers from the box, PRESERVING .github (needed while `data` is the repo default branch)
 seed=$(mktemp -d)
