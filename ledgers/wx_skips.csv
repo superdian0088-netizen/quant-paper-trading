@@ -10135,3 +10135,165 @@ ts_utc,strategy,event_slug,bucket,side,model_p,best_ask,edge,reason
 2026-12-09T09:14:40Z,RAW_8PP,highest-temperature-in-mexico-city-on-december-10-2026,24°C or higher,YES,0.5730612967220414,0.058,0.5145149367220414,open_exposure_cap
 2026-12-09T09:14:40Z,RAW_8PP,highest-temperature-in-panama-city-on-december-10-2026,32°C,NO,0.8235806772096356,0.55,0.2711056772096355,open_exposure_cap
 2026-12-09T09:14:40Z,FAV_D1_CONTROL,highest-temperature-in-tokyo-on-december-10-2026,10°C,YES,,0.65,,below_min_size_or_depth
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-ankara-on-december-9-2026,-1°C,NO,0.8281376695458517,0.49,0.3356386695458517,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-munich-on-december-9-2026,3°C,NO,0.7858165355267708,0.37,0.41348553552677075,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-milan-on-december-9-2026,8°C,YES,0.378754069803128,0.08,0.29801806980312795,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-madrid-on-december-9-2026,13°C,NO,0.8712980677125207,0.46,0.4088140677125207,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-chongqing-on-december-9-2026,9°C,NO,0.3982910740795804,0.025,0.3730473240795804,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-wuhan-on-december-9-2026,4°C,NO,0.6621692478117456,0.1,0.5612692478117456,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-jeddah-on-december-9-2026,27°C,NO,0.24407989242649597,0.125,0.11798614242649597,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-cape-town-on-december-9-2026,37°C or higher,YES,0.888296110733493,0.563,0.32283580073349305,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-karachi-on-december-9-2026,27°C,NO,0.9623278912188538,0.747,0.2134379812188537,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-nyc-on-december-9-2026,52-53°F,NO,0.7268373352246137,0.35,0.3745623352246137,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-dallas-on-december-9-2026,64-65°F,NO,0.7619492513105283,0.3,0.4598492513105283,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-atlanta-on-december-9-2026,50-51°F,YES,0.49582878271878805,0.059,0.4362735927187881,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-miami-on-december-9-2026,84-85°F,NO,0.726251441487317,0.26,0.464327441487317,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-chicago-on-december-9-2026,46-47°F,NO,0.7638187527679542,0.41,0.3513997527679542,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-austin-on-december-9-2026,66-67°F,NO,0.7904326122283225,0.68,0.1082566122283225,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-sao-paulo-on-december-9-2026,29°C or higher,NO,0.6486706664889583,0.19,0.4571316664889583,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-buenos-aires-on-december-9-2026,32°C or higher,YES,0.2219697180184831,0.083,0.1382086080184831,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-toronto-on-december-9-2026,8°C,NO,0.8278501067989386,0.38,0.4454941067989385,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-seattle-on-december-9-2026,54-55°F,NO,0.7674420178202572,0.24,0.5256180178202572,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-denver-on-december-9-2026,46-47°F,NO,0.7584195430819801,0.51,0.24592054308198008,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-los-angeles-on-december-9-2026,74-75°F,NO,0.7798690897728755,0.48,0.2973730897728755,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-san-francisco-on-december-9-2026,60-61°F,NO,0.7928003175897568,0.56,0.2303363175897567,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-mexico-city-on-december-9-2026,25°C,NO,0.759502789481418,0.44,0.317038789481418,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-panama-city-on-december-9-2026,33°C,NO,0.6863223460304977,0.42,0.2638863460304977,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-warsaw-on-december-10-2026,4°C,NO,0.798290332782426,0.4,0.39589033278242597,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-london-on-december-10-2026,13°C,NO,0.6641297220048252,0.4,0.2617297220048252,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-paris-on-december-10-2026,12°C,NO,0.6732975993516912,0.31,0.3611585993516912,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-seoul-on-december-10-2026,7°C,NO,0.793574473249997,0.49,0.301075473249997,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-ankara-on-december-10-2026,2°C,NO,0.6937290737242997,0.57,0.12127807372429977,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-wellington-on-december-10-2026,20°C,NO,0.609540258813827,0.48,0.12704425881382703,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-lucknow-on-december-10-2026,26°C,NO,0.6948113757038441,0.43,0.26236037570384413,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-munich-on-december-10-2026,7°C,NO,0.7317758033744668,0.42,0.3093398033744668,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-tel-aviv-on-december-10-2026,17°C,NO,0.7235526096774854,0.48,0.24105660967748538,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-tokyo-on-december-10-2026,10°C,NO,0.724603574005053,0.38,0.342247574005053,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-shanghai-on-december-10-2026,10°C,NO,0.7662862613137453,0.55,0.21381126131374528,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-singapore-on-december-10-2026,32°C,NO,0.875602179834714,0.5,0.37310217983471405,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-milan-on-december-10-2026,11°C or higher,YES,0.839464936792032,0.65,0.187189936792032,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-madrid-on-december-10-2026,13°C,NO,0.8590599413936086,0.49,0.3665609413936087,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-taipei-on-december-10-2026,23°C,YES,0.23151863257298633,0.12,0.11046263257298633,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-chongqing-on-december-10-2026,11°C,NO,0.793215417274958,0.64,0.15091141727495805,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-wuhan-on-december-10-2026,8°C,NO,0.8148803561222887,0.61,0.2025013561222887,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-chengdu-on-december-10-2026,11°C,NO,0.790687541110737,0.57,0.2182365411107371,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-shenzhen-on-december-10-2026,21°C,NO,0.8504922650008659,0.71,0.13843326500086595,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-moscow-on-december-10-2026,-5°C,NO,0.6950281505448129,0.48,0.21253215054481295,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-istanbul-on-december-10-2026,10°C,NO,0.6259821433149861,0.41,0.21356314331498616,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-busan-on-december-10-2026,10°C,NO,0.8208908225326736,0.54,0.27840682253267357,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-amsterdam-on-december-10-2026,11°C,NO,0.7041031451084895,0.37,0.33177214510848946,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-helsinki-on-december-10-2026,-1°C,NO,0.7785083959635907,0.44,0.33604439596359065,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-kuala-lumpur-on-december-10-2026,32°C,YES,0.2739491166163328,0.05,0.22347411661633282,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-jeddah-on-december-10-2026,28°C,NO,0.773894194672543,0.53,0.2414031946725429,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-cape-town-on-december-10-2026,36°C or higher,YES,0.8603353618334886,0.32,0.5381593618334886,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-guangzhou-on-december-10-2026,19°C,NO,0.9838223142882458,0.76,0.2219983142882458,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-qingdao-on-december-10-2026,4°C,NO,0.6366811780885911,0.53,0.1041901780885911,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-karachi-on-december-10-2026,29°C,NO,0.6763893407740104,0.54,0.13390534077401028,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-manila-on-december-10-2026,33°C,NO,0.7417722705168789,0.39,0.34939327051687885,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-atlanta-on-december-10-2026,58-59°F,NO,0.921961724021076,0.51,0.409462724021076,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-miami-on-december-10-2026,86-87°F,NO,0.7014928044204103,0.32,0.37931680442041027,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-chicago-on-december-10-2026,42-43°F,NO,0.8086579803195257,0.58,0.22622198031952578,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-austin-on-december-10-2026,68-69°F,NO,0.7296285107135306,0.41,0.31720951071353065,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-houston-on-december-10-2026,68-69°F,NO,0.9656293256046542,0.43,0.5331783256046543,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-nyc-on-december-10-2026,50-51°F,NO,0.6808697535113747,0.46,0.21838575351137468,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-dallas-on-december-10-2026,62-63°F,NO,0.868113403309078,0.43,0.4356624033090781,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-sao-paulo-on-december-10-2026,30°C,NO,0.894797897133707,0.71,0.18273889713370706,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-buenos-aires-on-december-10-2026,29°C,NO,0.7506695592266048,0.63,0.11833855922660486,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-toronto-on-december-10-2026,8°C,NO,0.7608264214887069,0.64,0.11852242148870695,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-seattle-on-december-10-2026,54-55°F,NO,0.8586482723837111,0.4,0.4562482723837111,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-denver-on-december-10-2026,54-55°F,NO,0.7454508919688232,0.66,0.08320689196882314,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-los-angeles-on-december-10-2026,78-79°F,NO,0.8788850836658155,0.57,0.3064340836658156,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-san-francisco-on-december-10-2026,58-59°F,NO,0.764861235607967,0.59,0.17244223560796712,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-mexico-city-on-december-10-2026,24°C or higher,YES,0.6554630449184282,0.078,0.5767438849184282,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP,highest-temperature-in-panama-city-on-december-10-2026,32°C,NO,0.6863223460304977,0.57,0.11387134603049776,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP_L0,highest-temperature-in-ankara-on-december-9-2026,-1°C,NO,0.8281376695458517,0.49,0.3356386695458517,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP_L0,highest-temperature-in-milan-on-december-9-2026,8°C,YES,0.378754069803128,0.08,0.29801806980312795,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP_L0,highest-temperature-in-madrid-on-december-9-2026,13°C,NO,0.8712980677125207,0.46,0.4088140677125207,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP_L0,highest-temperature-in-chongqing-on-december-9-2026,9°C,NO,0.3982910740795804,0.025,0.3730473240795804,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP_L0,highest-temperature-in-wuhan-on-december-9-2026,4°C,NO,0.6621692478117456,0.1,0.5612692478117456,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP_L0,highest-temperature-in-cape-town-on-december-9-2026,37°C or higher,YES,0.888296110733493,0.563,0.32283580073349305,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP_L0,highest-temperature-in-karachi-on-december-9-2026,27°C,NO,0.9623278912188538,0.747,0.2134379812188537,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP_L0,highest-temperature-in-nyc-on-december-9-2026,52-53°F,NO,0.7268373352246137,0.35,0.3745623352246137,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP_L0,highest-temperature-in-dallas-on-december-9-2026,64-65°F,NO,0.7619492513105283,0.3,0.4598492513105283,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP_L0,highest-temperature-in-atlanta-on-december-9-2026,50-51°F,YES,0.49582878271878805,0.059,0.4362735927187881,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP_L0,highest-temperature-in-miami-on-december-9-2026,84-85°F,NO,0.726251441487317,0.26,0.464327441487317,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP_L0,highest-temperature-in-chicago-on-december-9-2026,46-47°F,NO,0.7638187527679542,0.41,0.3513997527679542,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP_L0,highest-temperature-in-austin-on-december-9-2026,66-67°F,NO,0.7904326122283225,0.68,0.1082566122283225,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP_L0,highest-temperature-in-sao-paulo-on-december-9-2026,29°C or higher,NO,0.6486706664889583,0.19,0.4571316664889583,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP_L0,highest-temperature-in-buenos-aires-on-december-9-2026,32°C or higher,YES,0.2219697180184831,0.083,0.1382086080184831,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP_L0,highest-temperature-in-toronto-on-december-9-2026,8°C,NO,0.8278501067989386,0.38,0.4454941067989385,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP_L0,highest-temperature-in-seattle-on-december-9-2026,54-55°F,NO,0.7674420178202572,0.24,0.5256180178202572,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP_L0,highest-temperature-in-denver-on-december-9-2026,46-47°F,NO,0.7584195430819801,0.51,0.24592054308198008,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP_L0,highest-temperature-in-los-angeles-on-december-9-2026,74-75°F,NO,0.7798690897728755,0.48,0.2973730897728755,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP_L0,highest-temperature-in-san-francisco-on-december-9-2026,60-61°F,NO,0.7928003175897568,0.56,0.2303363175897567,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP_L0,highest-temperature-in-mexico-city-on-december-9-2026,25°C,NO,0.759502789481418,0.44,0.317038789481418,open_exposure_cap
+2026-12-09T10:53:17Z,CAL_8PP_L0,highest-temperature-in-panama-city-on-december-9-2026,33°C,NO,0.6863223460304977,0.42,0.2638863460304977,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-milan-on-december-9-2026,8°C,YES,0.4544086070153978,0.08,0.37367260701539784,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-chongqing-on-december-9-2026,9°C,NO,0.38943574599378816,0.025,0.36419199599378815,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-wuhan-on-december-9-2026,4°C,NO,0.8437753487074136,0.1,0.7428753487074136,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-istanbul-on-december-9-2026,8°C,NO,0.9953409244309838,0.85,0.14406592443098376,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-jeddah-on-december-9-2026,27°C,NO,0.25708038138713385,0.125,0.13098663138713385,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-cape-town-on-december-9-2026,37°C or higher,YES,0.9966738964941984,0.563,0.4312135864941984,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-karachi-on-december-9-2026,27°C,NO,0.9991982926872369,0.747,0.2503083826872369,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-nyc-on-december-9-2026,52-53°F,NO,0.9288792403611138,0.35,0.5766042403611138,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-dallas-on-december-9-2026,64-65°F,NO,0.9999999999402527,0.3,0.6978999999402526,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-atlanta-on-december-9-2026,54-55°F,NO,0.7626874956605083,0.55,0.21021249566050826,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-miami-on-december-9-2026,82-83°F,YES,0.421251214122765,0.2,0.219651214122765,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-chicago-on-december-9-2026,44-45°F,YES,0.621211104586596,0.087,0.533416794586596,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-austin-on-december-9-2026,68°F or higher,NO,0.8681337980316944,0.46,0.40564979803169443,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-houston-on-december-9-2026,62-63°F,YES,0.23421467283692787,0.12,0.11315867283692788,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-sao-paulo-on-december-9-2026,29°C or higher,NO,0.717833820190411,0.19,0.526294820190411,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-buenos-aires-on-december-9-2026,29°C,NO,0.8167417770934806,0.72,0.09472577709348062,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-toronto-on-december-9-2026,8°C,NO,0.9953409244309838,0.38,0.6129849244309837,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-seattle-on-december-9-2026,52-53°F,YES,0.6919565311400768,0.1,0.5910565311400768,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-denver-on-december-9-2026,44-45°F,YES,0.514187350117463,0.19,0.32264835011746296,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-los-angeles-on-december-9-2026,74-75°F,NO,0.7237242652798639,0.48,0.2412282652798639,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-san-francisco-on-december-9-2026,58-59°F,YES,0.4724398897294806,0.164,0.30706884972948056,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-mexico-city-on-december-9-2026,25°C,NO,0.7283584019484703,0.44,0.2858944019484703,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-panama-city-on-december-9-2026,33°C,NO,0.8025912629101397,0.42,0.38015526291013974,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-warsaw-on-december-10-2026,4°C,NO,0.829052862634821,0.4,0.426652862634821,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-london-on-december-10-2026,13°C,NO,0.7304080702736456,0.4,0.3280080702736456,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-paris-on-december-10-2026,12°C,NO,0.4654112331296638,0.31,0.15327223312966382,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-seoul-on-december-10-2026,7°C,NO,0.703008280879373,0.49,0.21050928087937298,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-ankara-on-december-10-2026,1°C,YES,0.49277792235487117,0.28,0.21076192235487112,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-wellington-on-december-10-2026,20°C,NO,0.9453598168905997,0.48,0.4628638168905997,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-lucknow-on-december-10-2026,26°C,NO,0.8789597240885696,0.43,0.4465087240885696,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-munich-on-december-10-2026,6°C,YES,0.3809498401793192,0.11,0.2699708401793192,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-tel-aviv-on-december-10-2026,17°C,NO,0.7336824940418952,0.48,0.25118649404189525,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-tokyo-on-december-10-2026,10°C,NO,0.6741974814279306,0.38,0.29184148142793054,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-singapore-on-december-10-2026,32°C,NO,0.9773918623870248,0.5,0.47489186238702485,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-milan-on-december-10-2026,11°C or higher,YES,0.7994352288607239,0.65,0.14716022886072389,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-madrid-on-december-10-2026,13°C,NO,0.9959885783134743,0.49,0.5034895783134743,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-taipei-on-december-10-2026,22°C,NO,0.8623403426714843,0.57,0.28988934267148436,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-chongqing-on-december-10-2026,11°C,NO,0.7987132363753219,0.64,0.1564092363753219,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-beijing-on-december-10-2026,-1°C,YES,0.3529787729653203,0.088,0.26417621296532035,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-wuhan-on-december-10-2026,8°C,NO,0.803092461953157,0.61,0.19071346195315697,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-moscow-on-december-10-2026,-5°C,NO,0.7815021608275834,0.48,0.2990061608275834,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-istanbul-on-december-10-2026,9°C,YES,0.3363807224650802,0.22,0.11466472246508022,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-amsterdam-on-december-10-2026,10°C,YES,0.1981191869585281,0.048,0.1496622269585281,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-helsinki-on-december-10-2026,-1°C,NO,0.842694644100173,0.44,0.400230644100173,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-kuala-lumpur-on-december-10-2026,32°C,YES,0.5083207467703953,0.05,0.4578457467703953,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-jeddah-on-december-10-2026,28°C,NO,0.6531926591319338,0.53,0.12070165913193376,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-cape-town-on-december-10-2026,36°C or higher,YES,0.9210817778611142,0.32,0.5989057778611142,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-guangzhou-on-december-10-2026,19°C,NO,0.9344091801372006,0.76,0.1725851801372006,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-atlanta-on-december-10-2026,54-55°F,YES,0.6961122352743585,0.054,0.6416013952743586,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-miami-on-december-10-2026,84-85°F,YES,0.5582660495721424,0.24,0.31644204957214245,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-chicago-on-december-10-2026,42-43°F,NO,0.9191992964024065,0.58,0.33676329640240654,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-austin-on-december-10-2026,68-69°F,NO,0.9611682441719233,0.41,0.5487492441719233,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-houston-on-december-10-2026,68-69°F,NO,0.9791200851553332,0.43,0.5466690851553333,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-nyc-on-december-10-2026,48-49°F,YES,0.4553380988655233,0.12,0.3342820988655233,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-dallas-on-december-10-2026,62-63°F,NO,0.9999996167675548,0.43,0.5675486167675547,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-sao-paulo-on-december-10-2026,30°C,NO,0.894797897133707,0.71,0.18273889713370706,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-toronto-on-december-10-2026,6°C,YES,0.2687096514315179,0.08,0.18797365143151792,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-seattle-on-december-10-2026,54-55°F,NO,0.999757489253469,0.4,0.597357489253469,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-denver-on-december-10-2026,54-55°F,YES,0.49603187630472834,0.41,0.08361287630472836,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-los-angeles-on-december-10-2026,82-83°F,YES,0.4868658543089788,0.04,0.4464818543089788,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-san-francisco-on-december-10-2026,60-61°F,YES,0.4656076603103339,0.38,0.08325166031033387,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-mexico-city-on-december-10-2026,24°C or higher,YES,0.5662022188683689,0.078,0.48748305886836885,open_exposure_cap
+2026-12-09T10:53:17Z,RAW_8PP,highest-temperature-in-panama-city-on-december-10-2026,32°C,NO,0.8319188151921684,0.57,0.25946781519216844,open_exposure_cap
+2026-12-09T10:53:17Z,FAV_D1_CONTROL,highest-temperature-in-chengdu-on-december-10-2026,11°C,YES,,0.44,,open_exposure_cap
+2026-12-09T10:53:17Z,FAV_D1_CONTROL,highest-temperature-in-shenzhen-on-december-10-2026,21°C,YES,,0.34,,fav_price_out_of_band
+2026-12-09T10:53:17Z,FAV_D1_CONTROL,highest-temperature-in-kuala-lumpur-on-december-10-2026,33°C,YES,,0.51,,open_exposure_cap
+2026-12-09T10:53:17Z,FAV_D1_CONTROL,highest-temperature-in-guangzhou-on-december-10-2026,19°C,YES,,0.3,,fav_price_out_of_band
+2026-12-09T10:53:17Z,FAV_D1_CONTROL,highest-temperature-in-qingdao-on-december-10-2026,4°C,YES,,0.52,,open_exposure_cap
+2026-12-09T10:53:17Z,FAV_D1_CONTROL,highest-temperature-in-manila-on-december-10-2026,33°C,YES,,0.64,,open_exposure_cap
