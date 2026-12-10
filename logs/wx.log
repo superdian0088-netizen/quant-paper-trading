@@ -332,3 +332,6 @@
 2026-12-10T16:01:14Z ensemble refreshed 48 stations
 2026-12-10T16:01:34Z metar fetch failed GET failed https://aviationweather.gov/api/data/metar: HTTPError('502 Server Error: Bad Gateway for url: https://aviationweather.gov/api/data/metar?ids=EHAM%2CLTAC%2CKATL&format=raw&hours=30')
 2026-12-10T16:01:35Z scan ok events=143 tokens=3106 books=3106 metar=0 modeled=142 trades=2 closes=4 trade_enabled=True
+2026-12-10T16:51:45Z forecast refreshed 48 stations
+2026-12-10T16:52:02Z ensemble refreshed 48 stations
+2026-12-10T16:52:14Z scan ok events=134 tokens=2868 books=2868 metar=48 modeled=133 trades=1 closes=8 trade_enabled=True
