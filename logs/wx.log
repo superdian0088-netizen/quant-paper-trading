@@ -341,3 +341,6 @@
 2026-12-10T18:52:12Z forecast refreshed 48 stations
 2026-12-10T18:52:29Z ensemble refreshed 48 stations
 2026-12-10T18:52:50Z scan ok events=131 tokens=2842 books=2842 metar=48 modeled=130 trades=2 closes=1 trade_enabled=True
+2026-12-10T18:59:23Z forecast fetch failed GET failed https://api.open-meteo.com/v1/forecast: HTTPError('503 Server Error: Service Unavailable for url: https://api.open-meteo.com/v1/forecast?latitude=52.315%2C40.128%2C33.62972%2C30.1831%2C40.082%2C-34.822%2C35.179%2C-33.965&longitude=4.79%2C32.995%2C-84.44223%2C-97.68063%2C116.603%2C-58.536%2C128.938%2C18.602&hourly=temperature_2m&past_days=1&forecast_days=4&timezone=GMT')
+2026-12-10T18:59:39Z ensemble refreshed 48 stations
+2026-12-10T19:00:37Z scan ok events=131 tokens=2842 books=2842 metar=48 modeled=0 trades=0 closes=0 trade_enabled=True
