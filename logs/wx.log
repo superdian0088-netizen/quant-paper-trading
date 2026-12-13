@@ -615,3 +615,6 @@
 2026-12-13T07:50:56Z ensemble refreshed 48 stations
 2026-12-13T07:51:16Z metar fetch failed GET failed https://aviationweather.gov/api/data/metar: HTTPError('403 Client Error: Forbidden for url: https://aviationweather.gov/api/data/metar?ids=EHAM%2CLTAC%2CKATL&format=raw&hours=30')
 2026-12-13T07:51:17Z scan ok events=141 tokens=3082 books=3082 metar=0 modeled=140 trades=0 closes=5 trade_enabled=True
+2026-12-13T08:51:14Z forecast refreshed 48 stations
+2026-12-13T08:51:30Z ensemble refreshed 48 stations
+2026-12-13T08:51:57Z scan ok events=140 tokens=3060 books=3060 metar=48 modeled=139 trades=0 closes=1 trade_enabled=True
