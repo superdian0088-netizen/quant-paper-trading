@@ -77471,3 +77471,190 @@ ts_utc,strategy,event_slug,bucket,side,model_p,best_ask,edge,reason
 2026-12-20T18:21:53Z,RAW_8PP,highest-temperature-in-guangzhou-on-december-22-2026,17°C,NO,0.8948088449440232,0.79,0.10314984494402324,below_min_size_or_depth
 2026-12-20T18:21:53Z,RAW_8PP,highest-temperature-in-manila-on-december-22-2026,31°C,YES,0.4838420200684064,0.13,0.3527110200684064,below_min_size_or_depth
 2026-12-20T18:21:53Z,FAV_D1_CONTROL,highest-temperature-in-london-on-december-21-2026,9°C,YES,,0.71,,fav_price_out_of_band
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-warsaw-on-december-20-2026,9°C,NO,0.7204186540837747,0.46,0.2579346540837747,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-helsinki-on-december-20-2026,4°C,YES,0.38513315543715965,0.18,0.20365715543715965,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-atlanta-on-december-20-2026,58°F to 59°F,NO,0.9114630497783236,0.75,0.15958804977832364,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-miami-on-december-20-2026,70°F to 71°F,NO,0.8131530529288239,0.316,0.4949916129288239,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-chicago-on-december-20-2026,52°F to 53°F,YES,0.21629232092164333,0.09,0.12547332092164332,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-austin-on-december-20-2026,64°F to 65°F,NO,0.8128852828703585,0.49,0.3203862828703586,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-houston-on-december-20-2026,60°F to 61°F,NO,1.0,0.45,0.547525,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-nyc-on-december-20-2026,44°F to 45°F,NO,0.6187319257891641,0.34,0.2764879257891641,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-dallas-on-december-20-2026,64°F to 65°F,YES,0.3209179461053431,0.135,0.18475019610534307,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-buenos-aires-on-december-20-2026,34°C,NO,0.11682294050872888,0.03,0.08653194050872888,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-toronto-on-december-20-2026,6°C,NO,0.36656218331915447,0.09,0.2757431833191545,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-seattle-on-december-20-2026,38°F to 39°F,NO,1.0,0.243,0.75516049,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-denver-on-december-20-2026,62°F to 63°F,NO,0.7941530991412619,0.66,0.1319090991412618,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-los-angeles-on-december-20-2026,66°F to 67°F,YES,0.39675427064712865,0.05,0.34627927064712866,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-panama-city-on-december-20-2026,33°C,YES,0.28134770268511566,0.09,0.19052870268511568,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-warsaw-on-december-21-2026,11°C,NO,0.937376444395438,0.65,0.28510144439543794,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-london-on-december-21-2026,9°C,NO,0.5983834476852784,0.36,0.23607944768527844,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-paris-on-december-21-2026,10°C,NO,0.7033344623053981,0.37,0.33100346230539807,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-seoul-on-december-21-2026,3°C,NO,0.9697626654665408,0.67,0.29755166546654077,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-ankara-on-december-21-2026,9°C,NO,0.8984283441534464,0.66,0.23618434415344636,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-wellington-on-december-21-2026,21°C,NO,0.8507187880197332,0.64,0.20841478801973323,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-lucknow-on-december-21-2026,23°C,YES,0.33175824481336463,0.09,0.24093924481336465,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-munich-on-december-21-2026,6°C,NO,0.7644710947285378,0.63,0.13214009472853783,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-tel-aviv-on-december-21-2026,21°C,NO,0.7562934714715213,0.44,0.31382947147152124,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-tokyo-on-december-21-2026,5°C,NO,0.8105161540022945,0.65,0.15824115400229444,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-shanghai-on-december-21-2026,7°C,NO,0.8463281009172167,0.3,0.5442281009172167,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-singapore-on-december-21-2026,32°C,NO,0.7233897463958852,0.46,0.26090574639588515,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-milan-on-december-21-2026,9°C,YES,0.3501208149556425,0.15,0.19884581495564252,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-madrid-on-december-21-2026,9°C,NO,0.7237350302599413,0.51,0.2112360302599413,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-taipei-on-december-21-2026,17°C,NO,0.7663443618930295,0.59,0.17392536189302954,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-chongqing-on-december-21-2026,10°C,NO,0.7777317937011201,0.6,0.17533179370112018,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-beijing-on-december-21-2026,5°C,NO,0.7867781084066275,0.6,0.1843781084066276,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-wuhan-on-december-21-2026,7°C,NO,0.7948114815019165,0.51,0.28231248150191646,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-chengdu-on-december-21-2026,8°C,NO,0.8175018212857073,0.68,0.13532582128570725,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-shenzhen-on-december-21-2026,15°C,NO,0.7590877257426422,0.51,0.24658872574264212,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-moscow-on-december-21-2026,1°C,NO,0.6303221050859102,0.36,0.2680181050859103,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-istanbul-on-december-21-2026,17°C,NO,0.6636751981031241,0.28,0.3816591981031241,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-busan-on-december-21-2026,8°C,NO,0.7555746867644008,0.54,0.21309068676440068,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-amsterdam-on-december-21-2026,9°C,NO,0.6381130123209784,0.25,0.3862380123209784,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-helsinki-on-december-21-2026,6°C,NO,0.8784726028632777,0.38,0.49611660286327763,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-kuala-lumpur-on-december-21-2026,34°C,NO,0.8141949093939985,0.55,0.2617199093939985,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-jeddah-on-december-21-2026,34°C,NO,0.773894194672543,0.64,0.13159019467254296,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-cape-town-on-december-21-2026,25°C,NO,0.828731521857019,0.66,0.16648752185701898,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-guangzhou-on-december-21-2026,15°C,NO,0.740421521318976,0.54,0.1979375213189759,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-qingdao-on-december-21-2026,5°C,YES,0.2838326586824862,0.058,0.22528629868248617,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-karachi-on-december-21-2026,26°C,YES,0.2642557993606871,0.09,0.17343679936068712,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-manila-on-december-21-2026,33°C,YES,0.2229246804131697,0.12,0.10186868041316971,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-dallas-on-december-21-2026,66°F to 67°F,NO,0.8775528006516403,0.69,0.18541380065164037,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-atlanta-on-december-21-2026,62°F to 63°F,NO,0.8452910201697106,0.34,0.5030470201697106,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-miami-on-december-21-2026,76°F to 77°F,NO,0.6619636396857365,0.38,0.27960763968573643,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-chicago-on-december-21-2026,44°F to 45°F,NO,0.8480876670157633,0.35,0.4958126670157633,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-austin-on-december-21-2026,74°F to 75°F,YES,0.21052788941428552,0.085,0.12475013941428552,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-houston-on-december-21-2026,68°F to 69°F,NO,0.92226629623344,0.63,0.28993529623344005,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-nyc-on-december-21-2026,52°F to 53°F,NO,0.7405530769055738,0.33,0.4083420769055738,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-sao-paulo-on-december-21-2026,33°C,NO,0.8793781175743175,0.52,0.3568821175743174,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-buenos-aires-on-december-21-2026,28°C or below,NO,0.9926329508969294,0.564,0.42617391089692946,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-toronto-on-december-21-2026,5°C,NO,0.7425055822388852,0.35,0.3902305822388852,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-seattle-on-december-21-2026,40°F to 41°F,NO,0.8321151236486526,0.44,0.38965112364865256,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-denver-on-december-21-2026,64°F to 65°F,NO,0.8254910592187246,0.5,0.3229910592187246,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-los-angeles-on-december-21-2026,62°F to 63°F,NO,0.7083440876307194,0.39,0.3159650876307194,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-san-francisco-on-december-21-2026,52°F to 53°F,NO,0.7978430779759589,0.35,0.4455680779759589,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-mexico-city-on-december-21-2026,22°C,NO,0.7848837796212045,0.56,0.2224197796212044,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-panama-city-on-december-21-2026,31°C,NO,0.7006091212542871,0.59,0.10819012125428717,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-seoul-on-december-22-2026,7°C,NO,0.9372696581762866,0.55,0.38479465817628655,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-wellington-on-december-22-2026,17°C,NO,0.609540258813827,0.43,0.17708925881382703,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-lucknow-on-december-22-2026,24°C,YES,0.3329140906930204,0.11,0.22193509069302042,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-tokyo-on-december-22-2026,10°C,NO,0.776597681227804,0.56,0.21413368122780396,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-shanghai-on-december-22-2026,12°C,NO,0.7983486884930554,0.51,0.28584968849305536,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-singapore-on-december-22-2026,32°C,NO,0.7823330307528672,0.57,0.20988203075286727,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-taipei-on-december-22-2026,24°C,NO,0.819435359167132,0.61,0.20705635916713194,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-chongqing-on-december-22-2026,8°C,NO,0.8680621108766735,0.5,0.36556211087667356,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-beijing-on-december-22-2026,4°C,NO,0.7128637159570577,0.56,0.1503997159570576,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-wuhan-on-december-22-2026,8°C,NO,0.859816106965904,0.61,0.24743710696590404,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-chengdu-on-december-22-2026,8°C,NO,0.8659425891560436,0.67,0.1937315891560436,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-busan-on-december-22-2026,8°C,NO,0.8856761164527012,0.56,0.3232121164527011,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-kuala-lumpur-on-december-22-2026,33°C,NO,0.6882155679307954,0.6,0.08581556793079548,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-guangzhou-on-december-22-2026,17°C,NO,0.9081422355294169,0.79,0.11648323552941686,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-qingdao-on-december-22-2026,8°C,NO,0.6284373879043411,0.46,0.1659533879043411,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-karachi-on-december-22-2026,26°C,NO,0.6985422568101536,0.47,0.2260512568101536,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP,highest-temperature-in-manila-on-december-22-2026,32°C,NO,0.6846757434992017,0.46,0.22219174349920168,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-warsaw-on-december-20-2026,9°C,NO,0.7204186540837747,0.46,0.2579346540837747,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-helsinki-on-december-20-2026,4°C,YES,0.38513315543715965,0.18,0.20365715543715965,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-atlanta-on-december-20-2026,58°F to 59°F,NO,0.9114630497783236,0.75,0.15958804977832364,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-miami-on-december-20-2026,70°F to 71°F,NO,0.8131530529288239,0.316,0.4949916129288239,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-chicago-on-december-20-2026,52°F to 53°F,YES,0.21629232092164333,0.09,0.12547332092164332,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-austin-on-december-20-2026,64°F to 65°F,NO,0.8128852828703585,0.49,0.3203862828703586,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-houston-on-december-20-2026,60°F to 61°F,NO,1.0,0.45,0.547525,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-nyc-on-december-20-2026,44°F to 45°F,NO,0.6187319257891641,0.34,0.2764879257891641,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-dallas-on-december-20-2026,64°F to 65°F,YES,0.3209179461053431,0.135,0.18475019610534307,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-buenos-aires-on-december-20-2026,34°C,NO,0.11682294050872888,0.03,0.08653194050872888,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-toronto-on-december-20-2026,6°C,NO,0.36656218331915447,0.09,0.2757431833191545,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-seattle-on-december-20-2026,38°F to 39°F,NO,1.0,0.243,0.75516049,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-denver-on-december-20-2026,62°F to 63°F,NO,0.7941530991412619,0.66,0.1319090991412618,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-los-angeles-on-december-20-2026,66°F to 67°F,YES,0.39675427064712865,0.05,0.34627927064712866,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-panama-city-on-december-20-2026,33°C,YES,0.28134770268511566,0.09,0.19052870268511568,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-seoul-on-december-21-2026,3°C,NO,0.9697626654665408,0.67,0.29755166546654077,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-wellington-on-december-21-2026,21°C,NO,0.8507187880197332,0.64,0.20841478801973323,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-lucknow-on-december-21-2026,23°C,YES,0.33175824481336463,0.09,0.24093924481336465,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-tokyo-on-december-21-2026,5°C,NO,0.8105161540022945,0.65,0.15824115400229444,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-shanghai-on-december-21-2026,7°C,NO,0.8463281009172167,0.3,0.5442281009172167,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-singapore-on-december-21-2026,32°C,NO,0.7233897463958852,0.46,0.26090574639588515,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-taipei-on-december-21-2026,17°C,NO,0.7663443618930295,0.59,0.17392536189302954,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-chongqing-on-december-21-2026,10°C,NO,0.7777317937011201,0.6,0.17533179370112018,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-beijing-on-december-21-2026,5°C,NO,0.7867781084066275,0.6,0.1843781084066276,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-wuhan-on-december-21-2026,7°C,NO,0.7948114815019165,0.51,0.28231248150191646,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-chengdu-on-december-21-2026,8°C,NO,0.8175018212857073,0.68,0.13532582128570725,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-shenzhen-on-december-21-2026,15°C,NO,0.7590877257426422,0.51,0.24658872574264212,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-busan-on-december-21-2026,8°C,NO,0.7555746867644008,0.54,0.21309068676440068,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-kuala-lumpur-on-december-21-2026,34°C,NO,0.8141949093939985,0.55,0.2617199093939985,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-guangzhou-on-december-21-2026,15°C,NO,0.740421521318976,0.54,0.1979375213189759,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-qingdao-on-december-21-2026,5°C,YES,0.2838326586824862,0.058,0.22528629868248617,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-karachi-on-december-21-2026,26°C,YES,0.2642557993606871,0.09,0.17343679936068712,below_min_size_or_depth
+2026-12-20T19:14:57Z,CAL_8PP_L0,highest-temperature-in-manila-on-december-21-2026,33°C,YES,0.2229246804131697,0.12,0.10186868041316971,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-warsaw-on-december-20-2026,10°C,NO,0.9547087647366447,0.7,0.25260876473664473,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-helsinki-on-december-20-2026,4°C,YES,0.4068368430473983,0.18,0.2253608430473983,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-atlanta-on-december-20-2026,58°F to 59°F,NO,0.9376081175039501,0.75,0.18573311750395016,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-chicago-on-december-20-2026,50°F to 51°F,YES,0.6006424121533552,0.448,0.1501694521533552,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-austin-on-december-20-2026,62°F to 63°F,NO,1.0,0.77,0.22822900000000002,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-houston-on-december-20-2026,60°F to 61°F,NO,1.0,0.45,0.547525,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-nyc-on-december-20-2026,42°F to 43°F,NO,1.0,0.82,0.17852400000000002,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-dallas-on-december-20-2026,64°F to 65°F,YES,0.9997942734514742,0.135,0.8636265234514742,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-seattle-on-december-20-2026,40°F to 41°F,YES,0.9999861993696147,0.234,0.7641937593696148,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-denver-on-december-20-2026,62°F to 63°F,NO,0.7910198094546156,0.66,0.12877580945461553,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-los-angeles-on-december-20-2026,68°F to 69°F,YES,0.8042143241758231,0.49,0.3117153241758231,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-san-francisco-on-december-20-2026,60°F to 61°F,YES,0.9212716913539302,0.54,0.3787876913539301,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-panama-city-on-december-20-2026,32°C,NO,0.723122403909751,0.63,0.09079140390975105,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-warsaw-on-december-21-2026,9°C,YES,0.4405615024515965,0.08,0.3598255024515965,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-london-on-december-21-2026,8°C,YES,0.3363807224650802,0.06,0.2758167224650802,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-paris-on-december-21-2026,10°C,NO,0.7906997317470313,0.37,0.4183687317470313,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-seoul-on-december-21-2026,4°C,NO,0.9900454130380668,0.64,0.3477414130380668,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-ankara-on-december-21-2026,9°C,NO,0.9452511560589063,0.66,0.28300715605890625,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-wellington-on-december-21-2026,21°C,NO,0.9845254996507068,0.64,0.3422214996507068,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-lucknow-on-december-21-2026,23°C,YES,0.29231047173317015,0.09,0.20149147173317017,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-munich-on-december-21-2026,8°C,YES,0.18336879051055044,0.08,0.10263279051055044,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-tel-aviv-on-december-21-2026,21°C,NO,0.7595659382443155,0.44,0.3171019382443155,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-tokyo-on-december-21-2026,3°C,YES,0.24874018728848435,0.065,0.18313243728848433,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-shanghai-on-december-21-2026,7°C,NO,0.9587188435514641,0.3,0.6566188435514642,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-singapore-on-december-21-2026,32°C,NO,0.9444622329288187,0.46,0.4819782329288187,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-milan-on-december-21-2026,9°C,YES,0.41419024228681217,0.15,0.2629152422868122,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-taipei-on-december-21-2026,15°C,YES,0.42912108188745646,0.11,0.31814208188745646,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-chongqing-on-december-21-2026,10°C,NO,0.7587282012686088,0.6,0.1563282012686089,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-beijing-on-december-21-2026,5°C,NO,0.9507626765214405,0.6,0.3483626765214406,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-wuhan-on-december-21-2026,6°C,YES,0.23598505135845715,0.1,0.13508505135845716,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-chengdu-on-december-21-2026,9°C,YES,0.6006224499107657,0.33,0.2684114499107657,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-shenzhen-on-december-21-2026,15°C,YES,0.673074931194895,0.52,0.15057893119489496,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-moscow-on-december-21-2026,2°C,NO,0.9453598168905996,0.71,0.23330081689059956,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-istanbul-on-december-21-2026,16°C,YES,0.5505394255492752,0.16,0.3891954255492751,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-busan-on-december-21-2026,7°C,YES,0.6449902230161553,0.44,0.20252622301615525,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-amsterdam-on-december-21-2026,9°C,NO,0.6542828287419488,0.25,0.40240782874194875,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-helsinki-on-december-21-2026,6°C,NO,0.9281347849114788,0.38,0.5457787849114788,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-kuala-lumpur-on-december-21-2026,34°C,NO,0.9878030999832678,0.55,0.4353280999832677,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-cape-town-on-december-21-2026,25°C,NO,0.9605919393026019,0.66,0.29834793930260184,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-guangzhou-on-december-21-2026,14°C,YES,0.472568500644782,0.36,0.11026450064478205,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-qingdao-on-december-21-2026,7°C,NO,0.842694644100173,0.63,0.21036364410017305,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-karachi-on-december-21-2026,28°C,NO,0.9195802700319057,0.65,0.26730527003190563,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-manila-on-december-21-2026,32°C,NO,0.7358328499172209,0.61,0.12345384991722086,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-dallas-on-december-21-2026,68°F to 69°F,NO,0.9009124961696903,0.65,0.24863749616969022,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-atlanta-on-december-21-2026,62°F to 63°F,NO,0.8415531070148958,0.34,0.4993091070148958,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-miami-on-december-21-2026,76°F to 77°F,NO,0.8386308760902133,0.38,0.4562748760902132,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-chicago-on-december-21-2026,44°F to 45°F,NO,0.804994921612713,0.35,0.452719921612713,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-houston-on-december-21-2026,64°F to 65°F,YES,0.3436293133420101,0.061,0.2820565233420101,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-nyc-on-december-21-2026,52°F to 53°F,NO,0.9437390112821733,0.33,0.6115280112821733,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-sao-paulo-on-december-21-2026,33°C,NO,0.891291973339488,0.52,0.3687959733394879,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-buenos-aires-on-december-21-2026,28°C or below,NO,0.9750684670752502,0.564,0.4086094270752503,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-toronto-on-december-21-2026,4°C,YES,0.6449902230161553,0.15,0.4937152230161553,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-seattle-on-december-21-2026,40°F to 41°F,NO,0.9910587385394632,0.44,0.5485947385394632,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-denver-on-december-21-2026,64°F to 65°F,NO,0.8882298045290261,0.5,0.38572980452902617,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-los-angeles-on-december-21-2026,64°F to 65°F,NO,0.9569552700825404,0.69,0.2648162700825405,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-san-francisco-on-december-21-2026,50°F to 51°F,YES,0.6977806753780638,0.07,0.6271296753780637,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-mexico-city-on-december-21-2026,22°C,NO,0.7722145227568301,0.56,0.20975052275683004,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-panama-city-on-december-21-2026,30°C,YES,0.3987688041498723,0.079,0.3190412141498723,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-seoul-on-december-22-2026,7°C,NO,0.9787673477899108,0.55,0.42629234778991076,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-wellington-on-december-22-2026,17°C,NO,0.8662514740303133,0.43,0.43380047403031335,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-lucknow-on-december-22-2026,23°C,YES,0.43601472774640565,0.22,0.21429872774640565,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-tokyo-on-december-22-2026,10°C,NO,0.7848719363497915,0.56,0.2224079363497914,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-shanghai-on-december-22-2026,12°C,NO,0.8381459885919571,0.51,0.32564698859195707,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-singapore-on-december-22-2026,32°C,NO,0.9687281215315044,0.57,0.3962771215315045,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-taipei-on-december-22-2026,24°C,NO,0.9358929157187412,0.61,0.3235139157187412,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-chongqing-on-december-22-2026,8°C,NO,0.9026054372066805,0.5,0.40010543720668057,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-beijing-on-december-22-2026,4°C,NO,0.879821084878473,0.56,0.3173570848784729,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-wuhan-on-december-22-2026,8°C,NO,0.8743319650257423,0.61,0.2619529650257423,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-chengdu-on-december-22-2026,10°C,YES,0.30250867043451124,0.1,0.20160867043451125,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-shenzhen-on-december-22-2026,20°C,YES,0.3338048083236819,0.17,0.16239380832368192,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-busan-on-december-22-2026,8°C,NO,0.7333678439391192,0.56,0.17090384393911917,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-kuala-lumpur-on-december-22-2026,34°C,NO,0.9378826192269916,0.73,0.20591161922699164,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-qingdao-on-december-22-2026,7°C,NO,0.8420202485464403,0.69,0.14988124854644036,below_min_size_or_depth
+2026-12-20T19:14:57Z,RAW_8PP,highest-temperature-in-manila-on-december-22-2026,31°C,YES,0.45585598371726344,0.13,0.32472498371726344,below_min_size_or_depth
