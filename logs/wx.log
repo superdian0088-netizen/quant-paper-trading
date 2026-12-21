@@ -1534,3 +1534,6 @@
 2026-12-21T18:54:42Z forecast fetch failed GET failed https://api.open-meteo.com/v1/forecast: 429 {"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}
 2026-12-21T18:54:58Z ensemble refreshed 48 stations
 2026-12-21T18:55:19Z scan ok events=128 tokens=2816 books=2816 metar=48 modeled=0 trades=0 closes=0 trade_enabled=True
+2026-12-21T19:21:20Z forecast refreshed 48 stations
+2026-12-21T19:21:38Z ensemble refreshed 48 stations
+2026-12-21T19:21:53Z scan ok events=127 tokens=2794 books=2772 metar=48 modeled=127 trades=0 closes=1 trade_enabled=True
