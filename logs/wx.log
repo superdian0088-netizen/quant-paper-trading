@@ -1834,3 +1834,6 @@
 2026-12-24T14:42:30Z forecast refreshed 48 stations
 2026-12-24T14:42:48Z ensemble refreshed 48 stations
 2026-12-24T14:43:30Z scan ok events=143 tokens=3146 books=3146 metar=48 modeled=143 trades=0 closes=0 trade_enabled=True
+2026-12-24T15:31:48Z forecast fetch failed GET failed https://api.open-meteo.com/v1/forecast: 429 {"error":true,"reason":"Daily API request limit exceeded. Please try again tomorrow."}
+2026-12-24T15:32:07Z ensemble refreshed 48 stations
+2026-12-24T15:32:24Z scan ok events=146 tokens=3168 books=3036 metar=48 modeled=0 trades=0 closes=2 trade_enabled=True
