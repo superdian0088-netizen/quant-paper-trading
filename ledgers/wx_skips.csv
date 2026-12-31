@@ -146079,3 +146079,153 @@ ts_utc,strategy,event_slug,bucket,side,model_p,best_ask,edge,reason
 2026-12-31T12:50:12Z,RAW_8PP,highest-temperature-in-panama-city-on-january-1-2027,31°C,YES,0.4738381582509359,0.07,0.4031871582509359,below_min_size_or_depth
 2026-12-31T12:50:12Z,RAW_8PP,highest-temperature-in-wellington-on-january-2-2027,19°C,YES,0.543329390326178,0.14,0.402125390326178,below_min_size_or_depth
 2026-12-31T12:50:12Z,FAV_D1_CONTROL,highest-temperature-in-lucknow-on-january-1-2027,20°C,YES,,0.38,,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-london-on-december-31-2026,8°C,NO,0.7089132879086262,0.45,0.25643828790862616,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-milan-on-december-31-2026,8°C,YES,0.28904460021903833,0.074,0.21435936021903834,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-madrid-on-december-31-2026,11°C,NO,0.5149178563069665,0.3,0.21281785630696654,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-moscow-on-december-31-2026,2°C,NO,0.2403603834396244,0.046,0.1939215434396244,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-istanbul-on-december-31-2026,12°C,NO,0.2166457034542686,0.037,0.1792893934542686,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-cape-town-on-december-31-2026,24°C,NO,0.8249060675155447,0.34,0.4826620675155447,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-nyc-on-december-31-2026,46°F to 47°F,NO,0.7473415228123159,0.46,0.2848575228123159,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-dallas-on-december-31-2026,66°F to 67°F,NO,0.7474444325251764,0.61,0.13506543252517644,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-atlanta-on-december-31-2026,52°F to 53°F,NO,0.729474258623161,0.4,0.3270742586231609,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-miami-on-december-31-2026,72°F to 73°F,NO,0.8213456143399563,0.55,0.2688706143399563,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-chicago-on-december-31-2026,44°F to 45°F,NO,0.8968008279888475,0.55,0.3443258279888475,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-houston-on-december-31-2026,72°F to 73°F,NO,0.757485793576368,0.61,0.14510679357636802,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-sao-paulo-on-december-31-2026,36°C,NO,0.8122690236887938,0.57,0.2398180236887939,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-buenos-aires-on-december-31-2026,29°C,NO,0.824710939077914,0.64,0.18240693907791405,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-toronto-on-december-31-2026,5°C,NO,0.8066132955658691,0.52,0.28411729556586907,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-seattle-on-december-31-2026,46°F to 47°F,NO,0.785779137790632,0.6,0.18337913779063209,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-denver-on-december-31-2026,54°F to 55°F,YES,0.16280356192564047,0.028,0.13453140192564048,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-los-angeles-on-december-31-2026,62°F to 63°F,NO,1.0,0.56,0.4375359999999999,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-san-francisco-on-december-31-2026,56°F to 57°F,NO,1.0,0.56,0.4375359999999999,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-mexico-city-on-december-31-2026,23°C or higher,YES,0.7534403610338651,0.31,0.44130136103386514,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-panama-city-on-december-31-2026,33°C,NO,0.689233159387921,0.43,0.256782159387921,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-london-on-january-1-2027,5°C,NO,0.761344798677511,0.61,0.14896579867751103,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-paris-on-january-1-2027,10°C,NO,0.6638280684582176,0.46,0.20134406845821762,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-seoul-on-january-1-2027,-5°C,NO,0.9531961615790427,0.49,0.4606971615790428,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-ankara-on-january-1-2027,8°C,NO,0.7715805000947752,0.67,0.09936950009477519,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-wellington-on-january-1-2027,23°C,YES,0.390459741186173,0.12,0.269403741186173,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-lucknow-on-january-1-2027,20°C,NO,0.788384274283781,0.63,0.15605327428378102,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-munich-on-january-1-2027,7°C,NO,0.8331996155421558,0.47,0.36070861554215583,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-tel-aviv-on-january-1-2027,20°C,YES,0.23933652564866292,0.04,0.19895252564866292,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-shanghai-on-january-1-2027,5°C,NO,0.7363026338878794,0.51,0.22380363388787938,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-madrid-on-january-1-2027,10°C,NO,0.8336727066349641,0.59,0.24125370663496415,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-warsaw-on-january-1-2027,6°C,NO,0.7204186540837747,0.34,0.37817465408377465,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-chongqing-on-january-1-2027,9°C,NO,0.7518095485110574,0.52,0.22931354851105734,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-beijing-on-january-1-2027,1°C,NO,0.7128637159570577,0.54,0.1703797159570576,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-wuhan-on-january-1-2027,7°C,NO,0.8298317212901327,0.49,0.33733272129013275,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-chengdu-on-january-1-2027,11°C,NO,0.8032095627637281,0.7,0.10110956276372818,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-shenzhen-on-january-1-2027,19°C,NO,0.981741926240387,0.57,0.4092909262403871,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-moscow-on-january-1-2027,2°C,NO,0.6568837252998638,0.35,0.3046087252998638,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-istanbul-on-january-1-2027,14°C,NO,0.625982143314986,0.4,0.223582143314986,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-busan-on-january-1-2027,5°C,NO,0.7680675583328729,0.65,0.11579255833287283,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-amsterdam-on-january-1-2027,6°C,NO,0.6512478036859098,0.4,0.2488478036859098,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-helsinki-on-january-1-2027,4°C,YES,0.45746740579577816,0.074,0.3827821657957782,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-kuala-lumpur-on-january-1-2027,33°C,NO,0.7868320632891951,0.6,0.18443206328919515,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-jeddah-on-january-1-2027,31°C,NO,0.9031094502711025,0.63,0.2707784502711025,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-cape-town-on-january-1-2027,23°C,NO,0.8468194214051035,0.43,0.4143684214051035,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-guangzhou-on-january-1-2027,17°C,NO,0.8408854856207892,0.59,0.24846648562078932,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-qingdao-on-january-1-2027,-1°C,NO,0.636681178088591,0.42,0.21424517808859106,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-manila-on-january-1-2027,33°C,NO,0.6934093906878527,0.38,0.31105339068785265,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-nyc-on-january-1-2027,44°F to 45°F,NO,0.696070699203093,0.44,0.2536066992030929,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-dallas-on-january-1-2027,74°F to 75°F,NO,0.9428226862811759,0.56,0.38035868628117586,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-atlanta-on-january-1-2027,56°F to 57°F,NO,0.7371694278970835,0.45,0.2846944278970835,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-miami-on-january-1-2027,74°F to 75°F,NO,0.756618568744008,0.34,0.41437456874400797,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-chicago-on-january-1-2027,44°F to 45°F,NO,0.7842057360479873,0.59,0.19178673604798735,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-austin-on-january-1-2027,78°F to 79°F,NO,0.8517161426168948,0.64,0.20941214261689478,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-houston-on-january-1-2027,76°F to 77°F,NO,0.7203859225213076,0.51,0.20788692252130758,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-sao-paulo-on-january-1-2027,33°C or higher,YES,0.683378580701021,0.26,0.421454580701021,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-buenos-aires-on-january-1-2027,31°C,NO,0.806255574182805,0.62,0.183899574182805,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-toronto-on-january-1-2027,4°C,NO,0.7476369338048089,0.58,0.16520093380480894,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-seattle-on-january-1-2027,46°F to 47°F,NO,0.7690727802088049,0.55,0.21659778020880482,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-denver-on-january-1-2027,60°F to 61°F,NO,0.8995750456003603,0.8,0.09797504560036019,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-los-angeles-on-january-1-2027,64°F to 65°F,NO,0.8125470829320849,0.65,0.16027208293208484,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-san-francisco-on-january-1-2027,52°F to 53°F,NO,0.7561142150127771,0.56,0.19365021501277702,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-mexico-city-on-january-1-2027,24°C,NO,0.8091591981293014,0.41,0.3967401981293014,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-panama-city-on-january-1-2027,33°C,NO,0.7186522973148843,0.55,0.1661772973148843,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP,highest-temperature-in-wellington-on-january-2-2027,19°C,YES,0.41455979276631266,0.13,0.28342879276631266,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP_L0,highest-temperature-in-london-on-december-31-2026,8°C,NO,0.7089132879086262,0.45,0.25643828790862616,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP_L0,highest-temperature-in-milan-on-december-31-2026,8°C,YES,0.28904460021903833,0.074,0.21435936021903834,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP_L0,highest-temperature-in-madrid-on-december-31-2026,11°C,NO,0.5149178563069665,0.3,0.21281785630696654,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP_L0,highest-temperature-in-moscow-on-december-31-2026,2°C,NO,0.2403603834396244,0.046,0.1939215434396244,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP_L0,highest-temperature-in-istanbul-on-december-31-2026,12°C,NO,0.2166457034542686,0.037,0.1792893934542686,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP_L0,highest-temperature-in-cape-town-on-december-31-2026,24°C,NO,0.8249060675155447,0.34,0.4826620675155447,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP_L0,highest-temperature-in-nyc-on-december-31-2026,46°F to 47°F,NO,0.7473415228123159,0.46,0.2848575228123159,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP_L0,highest-temperature-in-dallas-on-december-31-2026,66°F to 67°F,NO,0.7474444325251764,0.61,0.13506543252517644,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP_L0,highest-temperature-in-atlanta-on-december-31-2026,52°F to 53°F,NO,0.729474258623161,0.4,0.3270742586231609,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP_L0,highest-temperature-in-miami-on-december-31-2026,72°F to 73°F,NO,0.8213456143399563,0.55,0.2688706143399563,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP_L0,highest-temperature-in-chicago-on-december-31-2026,44°F to 45°F,NO,0.8968008279888475,0.55,0.3443258279888475,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP_L0,highest-temperature-in-houston-on-december-31-2026,72°F to 73°F,NO,0.757485793576368,0.61,0.14510679357636802,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP_L0,highest-temperature-in-sao-paulo-on-december-31-2026,36°C,NO,0.8122690236887938,0.57,0.2398180236887939,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP_L0,highest-temperature-in-buenos-aires-on-december-31-2026,29°C,NO,0.824710939077914,0.64,0.18240693907791405,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP_L0,highest-temperature-in-toronto-on-december-31-2026,5°C,NO,0.8066132955658691,0.52,0.28411729556586907,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP_L0,highest-temperature-in-seattle-on-december-31-2026,46°F to 47°F,NO,0.785779137790632,0.6,0.18337913779063209,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP_L0,highest-temperature-in-denver-on-december-31-2026,54°F to 55°F,YES,0.16280356192564047,0.028,0.13453140192564048,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP_L0,highest-temperature-in-los-angeles-on-december-31-2026,62°F to 63°F,NO,1.0,0.56,0.4375359999999999,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP_L0,highest-temperature-in-san-francisco-on-december-31-2026,56°F to 57°F,NO,1.0,0.56,0.4375359999999999,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP_L0,highest-temperature-in-mexico-city-on-december-31-2026,23°C or higher,YES,0.7534403610338651,0.31,0.44130136103386514,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP_L0,highest-temperature-in-panama-city-on-december-31-2026,33°C,NO,0.689233159387921,0.43,0.256782159387921,below_min_size_or_depth
+2026-12-31T12:51:32Z,CAL_8PP_L0,highest-temperature-in-wellington-on-january-1-2027,23°C,YES,0.390459741186173,0.12,0.269403741186173,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-london-on-december-31-2026,7°C,YES,0.810359629021387,0.44,0.367895629021387,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-ankara-on-december-31-2026,6°C,YES,0.9993128620620841,0.87,0.12818186206208415,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-milan-on-december-31-2026,6°C,NO,0.8413447460685429,0.74,0.0994207460685429,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-madrid-on-december-31-2026,11°C,YES,0.8849303297782916,0.78,0.10321432977829148,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-cape-town-on-december-31-2026,24°C,NO,0.49913106868889523,0.34,0.15688706868889518,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-nyc-on-december-31-2026,46°F to 47°F,NO,0.8433978205070105,0.46,0.3809138205070105,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-dallas-on-december-31-2026,61°F or below,YES,0.6561294839549147,0.086,0.5693434439549147,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-atlanta-on-december-31-2026,52°F to 53°F,NO,0.6609417986665485,0.4,0.2585417986665484,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-miami-on-december-31-2026,72°F to 73°F,YES,0.7864280525984692,0.49,0.2939290525984692,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-chicago-on-december-31-2026,40°F to 41°F,YES,0.6628616920662295,0.08,0.5821256920662294,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-austin-on-december-31-2026,72°F to 73°F,NO,0.963765965078157,0.68,0.28158996507815703,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-houston-on-december-31-2026,72°F to 73°F,YES,0.5500218026653373,0.44,0.10755780266533727,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-sao-paulo-on-december-31-2026,37°C or higher,YES,0.3685035754371553,0.24,0.1266795754371553,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-buenos-aires-on-december-31-2026,29°C,NO,0.9837225687452281,0.64,0.34141856874522813,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-toronto-on-december-31-2026,3°C,YES,0.5433293903261773,0.047,0.49588148032617735,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-denver-on-december-31-2026,54°F to 55°F,YES,0.1671224791369786,0.028,0.13885031913697862,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-los-angeles-on-december-31-2026,62°F to 63°F,NO,1.0,0.56,0.4375359999999999,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-san-francisco-on-december-31-2026,58°F to 59°F,YES,0.9364708614435298,0.47,0.46397986144352976,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-mexico-city-on-december-31-2026,22°C,NO,0.7853402760841734,0.42,0.36290427608417347,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-panama-city-on-december-31-2026,32°C,YES,0.585448903426208,0.15,0.43417390342620804,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-london-on-january-1-2027,5°C,NO,0.7630463597110484,0.61,0.1506673597110484,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-paris-on-january-1-2027,10°C,NO,0.6395702864784228,0.46,0.17708628647842284,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-seoul-on-january-1-2027,-5°C,NO,0.99978370898265,0.49,0.50728470898265,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-ankara-on-january-1-2027,6°C,YES,0.6006224499107662,0.15,0.4493474499107662,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-wellington-on-january-1-2027,20°C,NO,0.9512043025025649,0.75,0.19932930250256498,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-lucknow-on-january-1-2027,20°C,NO,0.7376441482788061,0.63,0.10531314827880611,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-munich-on-january-1-2027,7°C,NO,0.9710665610152652,0.47,0.49857556101526523,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-tel-aviv-on-january-1-2027,20°C,YES,0.20686935271659257,0.04,0.16648535271659257,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-shanghai-on-january-1-2027,5°C,NO,0.7310369547308389,0.51,0.2185379547308388,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-singapore-on-january-1-2027,27°C,YES,0.33064295055006115,0.14,0.18943895055006113,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-milan-on-january-1-2027,7°C,YES,0.3976463156506365,0.3,0.09554631565063654,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-madrid-on-january-1-2027,11°C,YES,0.6449902230161556,0.44,0.20252622301615558,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-warsaw-on-january-1-2027,5°C,YES,0.543329390326177,0.023,0.520104680326177,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-taipei-on-january-1-2027,16°C,YES,0.4449345622202693,0.1,0.3440345622202693,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-chongqing-on-january-1-2027,10°C,YES,0.4317630430413417,0.3,0.12966304304134174,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-beijing-on-january-1-2027,-1°C,YES,0.46389726852438445,0.037,0.42654095852438445,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-wuhan-on-january-1-2027,7°C,NO,0.758346285385745,0.49,0.26584728538574504,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-chengdu-on-january-1-2027,9°C,YES,0.34718825324673513,0.18,0.16571225324673514,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-shenzhen-on-january-1-2027,19°C,NO,0.9426917973432525,0.57,0.37024079734325255,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-moscow-on-january-1-2027,2°C,NO,0.8856174677162076,0.35,0.5333424677162076,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-istanbul-on-january-1-2027,13°C,YES,0.23745027926216306,0.07,0.16679927926216304,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-busan-on-january-1-2027,5°C,NO,0.875386839574475,0.65,0.223111839574475,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-amsterdam-on-january-1-2027,7°C,YES,0.40683684304739853,0.09,0.31601784304739855,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-helsinki-on-january-1-2027,4°C,YES,0.543329390326177,0.074,0.468644150326177,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-kuala-lumpur-on-january-1-2027,33°C,NO,0.7917721094056408,0.6,0.18937210940564086,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-jeddah-on-january-1-2027,31°C,NO,0.9051052694974079,0.63,0.2727742694974079,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-cape-town-on-january-1-2027,23°C,NO,0.6198384227201166,0.43,0.1873874227201166,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-guangzhou-on-january-1-2027,17°C,NO,0.7053002987932562,0.59,0.11288129879325626,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-nyc-on-january-1-2027,42°F to 43°F,YES,0.2289650658769719,0.06,0.1684010658769719,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-dallas-on-january-1-2027,74°F to 75°F,NO,0.9999990486502768,0.56,0.4375350486502767,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-atlanta-on-january-1-2027,58°F to 59°F,NO,0.7702788897760614,0.59,0.17785988977606149,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-miami-on-january-1-2027,74°F to 75°F,NO,0.4639114766237431,0.34,0.12166747662374305,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-chicago-on-january-1-2027,42°F to 43°F,YES,0.49709021258676167,0.33,0.16487921258676164,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-austin-on-january-1-2027,78°F to 79°F,NO,0.9707461078472267,0.64,0.3284421078472267,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-houston-on-january-1-2027,76°F to 77°F,NO,0.6387222992535322,0.51,0.12622329925353215,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-sao-paulo-on-january-1-2027,33°C or higher,YES,0.6969809334157402,0.26,0.4350569334157402,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-toronto-on-january-1-2027,5°C,NO,0.9467601205948775,0.73,0.21478912059487754,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-seattle-on-january-1-2027,46°F to 47°F,NO,0.725580026927414,0.55,0.17310502692741392,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-denver-on-january-1-2027,60°F to 61°F,NO,0.8967844148660125,0.8,0.09518441486601237,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-los-angeles-on-january-1-2027,60°F to 61°F,YES,0.4234466314605776,0.13,0.2923156314605776,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-mexico-city-on-january-1-2027,24°C,NO,0.7707846188839788,0.41,0.3583656188839788,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-panama-city-on-january-1-2027,31°C,YES,0.4738381582509359,0.07,0.4031871582509359,below_min_size_or_depth
+2026-12-31T12:51:32Z,RAW_8PP,highest-temperature-in-wellington-on-january-2-2027,19°C,YES,0.543329390326178,0.13,0.412198390326178,below_min_size_or_depth
