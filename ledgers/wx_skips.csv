@@ -154616,3 +154616,158 @@ ts_utc,strategy,event_slug,bucket,side,model_p,best_ask,edge,reason
 2027-01-01T22:20:11Z,RAW_8PP,highest-temperature-in-guangzhou-on-january-3-2027,17°C,YES,0.37692455517560347,0.053,0.3234226451756035,below_min_size_or_depth
 2027-01-01T22:20:11Z,RAW_8PP,highest-temperature-in-qingdao-on-january-3-2027,6°C,YES,0.36505656722734237,0.1,0.2641565672273424,below_min_size_or_depth
 2027-01-01T22:20:11Z,RAW_8PP,highest-temperature-in-manila-on-january-3-2027,32°C,YES,0.3926574630577191,0.22,0.1709414630577191,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-nyc-on-january-1-2027,42°F to 43°F,NO,1.0,0.045,0.95457025,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-san-francisco-on-january-1-2027,54°F to 55°F,NO,0.8584742532626429,0.57,0.286023253262643,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-mexico-city-on-january-1-2027,25°C or higher,YES,0.5984048412026564,0.229,0.36763925120265634,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-london-on-january-2-2027,5°C,NO,0.5983834476852782,0.45,0.14590844768527816,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-paris-on-january-2-2027,7°C,NO,0.6813647282412568,0.38,0.2990087282412568,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-seoul-on-january-2-2027,-3°C,NO,0.8418351954395612,0.51,0.32933619543956116,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-ankara-on-january-2-2027,8°C,NO,0.9061347121605083,0.7,0.2040347121605084,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-wellington-on-january-2-2027,21°C,YES,0.9930134373273881,0.87,0.12188243732738813,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-lucknow-on-january-2-2027,21°C,NO,0.7054785038882563,0.5,0.20297850388825633,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-munich-on-january-2-2027,6°C,NO,0.7263580768601418,0.63,0.09402707686014178,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-tel-aviv-on-january-2-2027,21°C,NO,0.690763467963049,0.44,0.24829946796304897,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-tokyo-on-january-2-2027,11°C,NO,0.8854244920518499,0.51,0.3729254920518499,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-shanghai-on-january-2-2027,7°C,NO,0.8306251412317828,0.39,0.43824614123178274,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-singapore-on-january-2-2027,31°C,NO,0.7513337845523895,0.6,0.1489337845523896,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-madrid-on-january-2-2027,13°C,NO,0.8078665823247141,0.53,0.27537558232471404,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-warsaw-on-january-2-2027,7°C,NO,0.8774849344252053,0.37,0.5051539344252052,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-taipei-on-january-2-2027,14°C,NO,0.8276051333146196,0.46,0.3651211333146196,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-chongqing-on-january-2-2027,7°C,NO,0.7607991579810435,0.42,0.3383631579810435,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-beijing-on-january-2-2027,5°C,NO,0.7385016858988723,0.52,0.21600568589887226,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-wuhan-on-january-2-2027,10°C,NO,0.798076530202998,0.49,0.305577530202998,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-chengdu-on-january-2-2027,13°C,NO,0.8741795503737971,0.65,0.22190455037379708,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-shenzhen-on-january-2-2027,17°C,NO,0.8271399668222342,0.69,0.13500096682223428,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-istanbul-on-january-2-2027,16°C,NO,0.6243232883878158,0.45,0.1718482883878158,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-busan-on-january-2-2027,4°C,NO,0.7588767470615156,0.43,0.32642574706151567,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-amsterdam-on-january-2-2027,6°C,NO,0.65124780368591,0.39,0.2588688036859099,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-kuala-lumpur-on-january-2-2027,35°C,NO,0.752989624937416,0.56,0.19052562493741587,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-jeddah-on-january-2-2027,32°C,NO,0.773894194672543,0.63,0.14156319467254297,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-cape-town-on-january-2-2027,30°C or higher,YES,0.8686676504067248,0.22,0.6469516504067248,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-guangzhou-on-january-2-2027,14°C,NO,0.9643350252497164,0.748,0.21445006524971633,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-qingdao-on-january-2-2027,3°C,NO,0.661855274910007,0.24,0.42003127491000697,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-manila-on-january-2-2027,32°C,NO,0.769222255645793,0.52,0.24672625564579298,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-nyc-on-january-2-2027,42°F to 43°F,NO,0.7884856155724566,0.4,0.3860856155724565,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-dallas-on-january-2-2027,74°F to 75°F,NO,0.6972061007843127,0.53,0.16471510078431262,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-atlanta-on-january-2-2027,62°F to 63°F,NO,0.9046071464230285,0.74,0.1626831464230285,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-miami-on-january-2-2027,74°F to 75°F,NO,0.9062454431814927,0.29,0.6141864431814927,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-chicago-on-january-2-2027,40°F to 41°F,NO,0.768180932206636,0.49,0.275681932206636,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-austin-on-january-2-2027,78°F to 79°F,NO,0.7337563773470465,0.46,0.27127237734704646,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-houston-on-january-2-2027,76°F to 77°F,NO,0.7234519328819504,0.27,0.4514809328819504,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-buenos-aires-on-january-2-2027,31°C,NO,0.7506695592266048,0.44,0.3082055592266048,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-toronto-on-january-2-2027,2°C,NO,0.7476369338048089,0.58,0.16520093380480894,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-seattle-on-january-2-2027,44°F to 45°F,NO,0.7601891182900293,0.38,0.3778331182900293,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-denver-on-january-2-2027,60°F to 61°F,NO,0.7376705486721018,0.65,0.08539554867210175,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-los-angeles-on-january-2-2027,62°F to 63°F,NO,0.8990837070893427,0.2,0.6974837070893427,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-san-francisco-on-january-2-2027,56°F to 57°F,NO,0.7924529224583501,0.28,0.51043692245835,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-mexico-city-on-january-2-2027,26°C or higher,YES,0.43534273897500353,0.06,0.3747787389750035,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-panama-city-on-january-2-2027,33°C,NO,0.7297937584649945,0.46,0.2673097584649945,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-seoul-on-january-3-2027,-1°C,NO,0.9999313255680455,0.71,0.28787232556804554,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-ankara-on-january-3-2027,12°C,YES,0.20049786984284113,0.09,0.10967886984284113,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-wellington-on-january-3-2027,19°C,YES,0.44900539945596973,0.1,0.34810539945596974,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-lucknow-on-january-3-2027,23°C,YES,0.3051886242961559,0.12,0.1841326242961559,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-tel-aviv-on-january-3-2027,22°C,NO,0.6556108879942208,0.46,0.19312688799422084,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-tokyo-on-january-3-2027,9°C,NO,0.7698162890134477,0.37,0.39748528901344765,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-shanghai-on-january-3-2027,9°C,NO,0.7662862613137453,0.47,0.29379526131374534,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-singapore-on-january-3-2027,32°C,NO,0.7665727094934079,0.44,0.3241087094934079,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-taipei-on-january-3-2027,17°C,NO,0.850535450557827,0.65,0.19826045055782693,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-chongqing-on-january-3-2027,10°C,NO,0.8956668271469346,0.72,0.17365082714693458,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-beijing-on-january-3-2027,7°C,NO,0.8058251688870675,0.61,0.19344616888706745,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-wuhan-on-january-3-2027,12°C,NO,0.8195227974213427,0.47,0.3470317974213427,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-shenzhen-on-january-3-2027,19°C,NO,0.8392995381665649,0.61,0.22692053816656488,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-istanbul-on-january-3-2027,17°C,NO,0.6636751981031241,0.37,0.2913441981031241,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-busan-on-january-3-2027,3°C,NO,0.7874868493330303,0.54,0.24500284933303018,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-helsinki-on-january-3-2027,3°C,NO,0.4928574008284775,0.26,0.23093340082847752,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-kuala-lumpur-on-january-3-2027,35°C,NO,0.7390254447158262,0.5,0.23652544471582626,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-jeddah-on-january-3-2027,31°C or higher,NO,0.99866787326594,0.5,0.49616787326594003,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-cape-town-on-january-3-2027,31°C or higher,YES,0.4805789256214992,0.15,0.3293039256214992,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-guangzhou-on-january-3-2027,20°C,NO,0.7986805924555489,0.69,0.10654159245554895,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-qingdao-on-january-3-2027,8°C,NO,0.896801718746245,0.63,0.26447071874624506,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP,highest-temperature-in-manila-on-january-3-2027,33°C,YES,0.24488098100032674,0.092,0.15204562100032676,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP_L0,highest-temperature-in-nyc-on-january-1-2027,42°F to 43°F,NO,1.0,0.045,0.95457025,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP_L0,highest-temperature-in-san-francisco-on-january-1-2027,54°F to 55°F,NO,0.8584742532626429,0.57,0.286023253262643,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP_L0,highest-temperature-in-mexico-city-on-january-1-2027,25°C or higher,YES,0.5984048412026564,0.229,0.36763925120265634,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP_L0,highest-temperature-in-seoul-on-january-2-2027,-3°C,NO,0.8418351954395612,0.51,0.32933619543956116,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP_L0,highest-temperature-in-ankara-on-january-2-2027,8°C,NO,0.9061347121605083,0.7,0.2040347121605084,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP_L0,highest-temperature-in-wellington-on-january-2-2027,21°C,YES,0.9930134373273881,0.87,0.12188243732738813,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP_L0,highest-temperature-in-lucknow-on-january-2-2027,21°C,NO,0.7054785038882563,0.5,0.20297850388825633,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP_L0,highest-temperature-in-tel-aviv-on-january-2-2027,21°C,NO,0.690763467963049,0.44,0.24829946796304897,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP_L0,highest-temperature-in-tokyo-on-january-2-2027,11°C,NO,0.8854244920518499,0.51,0.3729254920518499,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP_L0,highest-temperature-in-shanghai-on-january-2-2027,7°C,NO,0.8306251412317828,0.39,0.43824614123178274,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP_L0,highest-temperature-in-singapore-on-january-2-2027,31°C,NO,0.7513337845523895,0.6,0.1489337845523896,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP_L0,highest-temperature-in-taipei-on-january-2-2027,14°C,NO,0.8276051333146196,0.46,0.3651211333146196,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP_L0,highest-temperature-in-chongqing-on-january-2-2027,7°C,NO,0.7607991579810435,0.42,0.3383631579810435,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP_L0,highest-temperature-in-beijing-on-january-2-2027,5°C,NO,0.7385016858988723,0.52,0.21600568589887226,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP_L0,highest-temperature-in-wuhan-on-january-2-2027,10°C,NO,0.798076530202998,0.49,0.305577530202998,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP_L0,highest-temperature-in-chengdu-on-january-2-2027,13°C,NO,0.8741795503737971,0.65,0.22190455037379708,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP_L0,highest-temperature-in-shenzhen-on-january-2-2027,17°C,NO,0.8271399668222342,0.69,0.13500096682223428,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP_L0,highest-temperature-in-istanbul-on-january-2-2027,16°C,NO,0.6243232883878158,0.45,0.1718482883878158,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP_L0,highest-temperature-in-busan-on-january-2-2027,4°C,NO,0.7588767470615156,0.43,0.32642574706151567,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP_L0,highest-temperature-in-kuala-lumpur-on-january-2-2027,35°C,NO,0.752989624937416,0.56,0.19052562493741587,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP_L0,highest-temperature-in-jeddah-on-january-2-2027,32°C,NO,0.773894194672543,0.63,0.14156319467254297,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP_L0,highest-temperature-in-cape-town-on-january-2-2027,30°C or higher,YES,0.8686676504067248,0.22,0.6469516504067248,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP_L0,highest-temperature-in-guangzhou-on-january-2-2027,14°C,NO,0.9643350252497164,0.748,0.21445006524971633,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP_L0,highest-temperature-in-qingdao-on-january-2-2027,3°C,NO,0.661855274910007,0.24,0.42003127491000697,below_min_size_or_depth
+2027-01-01T22:56:13Z,CAL_8PP_L0,highest-temperature-in-manila-on-january-2-2027,32°C,NO,0.769222255645793,0.52,0.24672625564579298,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-nyc-on-january-1-2027,44°F to 45°F,YES,0.9934287222428054,0.031,0.9621283322428055,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-san-francisco-on-january-1-2027,54°F to 55°F,NO,0.8165528756745173,0.57,0.24410187567451735,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-mexico-city-on-january-1-2027,25°C or higher,YES,0.409837893801548,0.229,0.17907230380154798,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-london-on-january-2-2027,4°C,YES,0.2684591502555484,0.1,0.1675591502555484,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-seoul-on-january-2-2027,-2°C,YES,0.5624479486242562,0.1,0.4615479486242562,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-ankara-on-january-2-2027,5°C,YES,0.5843839829752071,0.047,0.5369360729752071,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-wellington-on-january-2-2027,21°C,YES,0.9999999892824097,0.87,0.12886898928240975,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-lucknow-on-january-2-2027,21°C,NO,0.7133167908453004,0.5,0.21081679084530047,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-munich-on-january-2-2027,6°C,YES,0.6449902230161553,0.4,0.24259022301615524,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-tel-aviv-on-january-2-2027,21°C,NO,0.6850267986220411,0.44,0.24256279862204105,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-tokyo-on-january-2-2027,11°C,NO,0.9444023990661269,0.51,0.43190339906612685,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-shanghai-on-january-2-2027,7°C,NO,0.918357160079107,0.39,0.5259781600791069,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-singapore-on-january-2-2027,29°C,YES,0.4864210617189843,0.081,0.4046766717189843,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-milan-on-january-2-2027,8°C,YES,0.41954323921485265,0.33,0.08733223921485261,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-madrid-on-january-2-2027,11°C,YES,0.5618338399855509,0.07,0.4911828399855509,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-warsaw-on-january-2-2027,7°C,NO,0.9773931055980651,0.37,0.6050621055980652,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-taipei-on-january-2-2027,14°C,NO,0.7006588590952523,0.46,0.23817485909525227,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-chongqing-on-january-2-2027,7°C,NO,0.9318410199566018,0.42,0.5094050199566018,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-beijing-on-january-2-2027,5°C,NO,0.9346034324563349,0.52,0.41210743245633485,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-chengdu-on-january-2-2027,11°C,YES,0.5041461610133584,0.13,0.3730151610133584,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-istanbul-on-january-2-2027,17°C,NO,0.9180177904548492,0.69,0.22587879045484927,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-busan-on-january-2-2027,3°C,YES,0.5450219601254092,0.24,0.30319796012540917,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-amsterdam-on-january-2-2027,6°C,NO,0.7633842060699062,0.39,0.37100520606990617,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-kuala-lumpur-on-january-2-2027,35°C,NO,0.9344842068612698,0.56,0.3720202068612697,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-cape-town-on-january-2-2027,30°C or higher,YES,0.9999770138932598,0.22,0.7782610138932597,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-qingdao-on-january-2-2027,2°C,YES,0.3363807224650796,0.147,0.18812681246507962,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-nyc-on-january-2-2027,42°F to 43°F,NO,0.9035990066754741,0.4,0.5011990066754741,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-dallas-on-january-2-2027,74°F to 75°F,NO,0.974312300449867,0.53,0.441821300449867,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-atlanta-on-january-2-2027,58°F to 59°F,YES,0.37647270542723815,0.13,0.24534170542723815,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-miami-on-january-2-2027,76°F to 77°F,YES,0.6865037718942281,0.059,0.6269485818942281,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-chicago-on-january-2-2027,38°F to 39°F,NO,0.7309212675071445,0.64,0.08861726750714449,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-austin-on-january-2-2027,78°F to 79°F,NO,0.813946960389784,0.46,0.351462960389784,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-houston-on-january-2-2027,78°F to 79°F,YES,0.22379644794901207,0.14,0.08259244794901205,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-sao-paulo-on-january-2-2027,29°C or higher,YES,0.9881286870098955,0.85,0.13685368700989553,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-buenos-aires-on-january-2-2027,31°C,NO,0.695373298615169,0.44,0.25290929861516903,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-toronto-on-january-2-2027,1°C,YES,0.673074931194895,0.39,0.280695931194895,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-seattle-on-january-2-2027,46°F to 47°F,NO,0.9537683348444306,0.84,0.1124243348444306,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-los-angeles-on-january-2-2027,62°F to 63°F,NO,0.9999714984571113,0.2,0.7983714984571113,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-san-francisco-on-january-2-2027,54°F to 55°F,YES,0.7025664417926423,0.17,0.5311554417926423,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-mexico-city-on-january-2-2027,24°C,NO,0.7936936138707135,0.5,0.2911936138707135,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-panama-city-on-january-2-2027,33°C,NO,0.6358315387334982,0.46,0.17334753873349817,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-seoul-on-january-3-2027,-1°C,NO,0.9999605362555302,0.71,0.28790153625553017,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-wellington-on-january-3-2027,21°C,NO,0.9972735201185687,0.6,0.3948735201185688,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-lucknow-on-january-3-2027,22°C,YES,0.37789194185993746,0.27,0.10592094185993745,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-tel-aviv-on-january-3-2027,22°C,NO,0.6621550414203413,0.46,0.1996710414203413,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-tokyo-on-january-3-2027,9°C,NO,0.813994524656945,0.37,0.441663524656945,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-shanghai-on-january-3-2027,8°C,YES,0.4949425595586693,0.1,0.3940425595586693,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-singapore-on-january-3-2027,32°C,NO,0.9620116111282802,0.44,0.5195476111282802,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-taipei-on-january-3-2027,17°C,NO,0.7803573599050203,0.65,0.12808235990502026,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-chongqing-on-january-3-2027,12°C,YES,0.4570409303131584,0.16,0.29569693031315836,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-beijing-on-january-3-2027,7°C,NO,0.9354779713958681,0.61,0.3230989713958681,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-wuhan-on-january-3-2027,11°C,YES,0.508674694033602,0.25,0.256799694033602,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-chengdu-on-january-3-2027,11°C,YES,0.543329390326177,0.32,0.22115339032617698,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-istanbul-on-january-3-2027,16°C,YES,0.5706450292422853,0.14,0.42944102924228533,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-busan-on-january-3-2027,4°C,NO,0.892283091829945,0.6,0.2898830918299451,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-helsinki-on-january-3-2027,2°C,YES,0.269591929726355,0.17,0.09818092972635498,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-kuala-lumpur-on-january-3-2027,35°C,NO,0.9407518353984615,0.5,0.4382518353984616,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-jeddah-on-january-3-2027,31°C or higher,NO,0.9997931504014143,0.5,0.4972931504014143,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-cape-town-on-january-3-2027,31°C or higher,YES,0.8764412415735715,0.15,0.7251662415735716,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-guangzhou-on-january-3-2027,17°C,YES,0.37692455517560347,0.055,0.3214048051756035,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-qingdao-on-january-3-2027,6°C,YES,0.36505656722734237,0.1,0.2641565672273424,below_min_size_or_depth
+2027-01-01T22:56:13Z,RAW_8PP,highest-temperature-in-manila-on-january-3-2027,32°C,YES,0.3926574630577191,0.22,0.1709414630577191,below_min_size_or_depth
